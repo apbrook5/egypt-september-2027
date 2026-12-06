@@ -1,0 +1,34 @@
+name: Rebuild page
+
+# Rebuilds index.html whenever briefing.md or build.py changes on main,
+# then commits it so GitHub Pages republishes the site.
+on:
+  push:
+    branches: [main]
+    paths: [briefing.md, build.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install markdown
+      - run: python3 build.py
+      - name: Commit index.html if it changed
+        run: |
+          if git diff --quiet index.html; then
+            echo "index.html unchanged"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html
+            git commit -m "Rebuild index.html from briefing.md"
+            git push
+          fi
