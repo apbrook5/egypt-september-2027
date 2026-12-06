@@ -6,11 +6,15 @@ Trip briefing book for the Gate 1 Travel tour of Egypt (Cairo, Aswan, Nile cruis
 
 ## How to update the briefing
 
-All the content is in **`briefing.md`**. Don't edit `index.html`: it's generated from `briefing.md` and gets overwritten.
+**The master copy is the Claude Doc "Egypt Trip Briefing Book — September 2027"** (https://claude.ai/artifact/YJ89SeVXwZSrVSTuFNy4Rs). Edit the briefing there, then publish:
 
-1. Edit `briefing.md` on GitHub (open it, click the pencil icon) or in your own copy of the repo.
-2. Commit to `main`.
-3. The **Rebuild page** action (see the Actions tab) regenerates `index.html` and commits it. GitHub Pages republishes the site a minute or two later.
+1. In any Claude chat, say: **"Publish the Egypt briefing doc to apbrooks.net."** The Doc's *Website* tab has the steps Claude follows.
+2. Claude exports the Doc as Markdown, runs `sync_from_doc.py` (which removes the reservation number and other private details and puts the maps back), commits `briefing.md`, and pushes.
+3. The **Rebuild page** action (Actions tab) regenerates `index.html`. GitHub Pages republishes a minute or two later.
+
+You can also edit `briefing.md` directly on GitHub for a quick fix, but the next publish from the Doc will overwrite it. Put lasting changes in the Doc.
+
+New map or picture in the Doc? Add the image file to `images/` as the next `map-NN.png` **in document order** (renumber later files if it goes in the middle). `sync_from_doc.py` stops if the Doc's picture count and the files in `images/` don't match.
 
 ### Formatting cheat sheet
 
@@ -36,13 +40,14 @@ The page design (colors, sidebar, print layout) is the template inside `build.py
 
 ## Privacy
 
-The repo and site are public. Keep reservation numbers, confirmation codes, passport details and similar information out of `briefing.md`. The page asks search engines not to index it, but anyone with the link can read it.
+The repo and site are public. `sync_from_doc.py` removes the Gate 1 reservation number and stops if it finds anything else that looks like a booking reference, confirmation code, ticket or passport number. The Doc itself can keep those details. The page asks search engines not to index it, but anyone with the link can read it.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `briefing.md` | The briefing content: edit this |
+| `briefing.md` | The briefing content, generated from the Claude Doc |
+| `sync_from_doc.py` | Turns the Doc's Markdown export into `briefing.md`, removing private details |
 | `build.py` | Turns `briefing.md` into `index.html` |
 | `index.html` | The generated page that GitHub Pages serves |
 | `images/` | Route and site maps |
