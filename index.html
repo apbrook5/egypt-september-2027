@@ -3,30 +3,42 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Egypt Trip Briefing Book — September 2027</title>
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<title>Trip at a glance — Egypt Trip Briefing Book</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>𓂀</text></svg>">
 <style>
-:root { --ink:#1f2d3d; --navy:#1e3a5f; --sand:#f4ead5; --sand2:#e9dcbf; --red:#b03a2e; --gold:#a8791e; --muted:#5c6670; }
+:root { --ink:#1f2d3d; --navy:#1e3a5f; --navy2:#2c5a8a; --sand:#f4ead5; --sand2:#e9dcbf; --gold:#a8791e; --muted:#5c6670; }
 * { box-sizing:border-box; }
-html { scroll-behavior:smooth; scroll-padding-top:1rem; }
+html { scroll-padding-top:4.5rem; }
 body { margin:0; font:17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:#fbf8f1; }
-header.hero { background:linear-gradient(135deg, var(--navy), #2c5a8a); color:#fff; padding:2.5rem 1.25rem 2rem; }
-header.hero .wrap { max-width:1180px; margin:0 auto; }
-header.hero h1 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.8rem, 4vw, 2.6rem); margin:0 0 .3rem; }
-header.hero p { margin:0; opacity:.85; }
-.layout { max-width:1180px; margin:0 auto; display:grid; grid-template-columns:240px 1fr; gap:2.5rem; padding:1.5rem 1.25rem 4rem; }
-nav.toc { position:sticky; top:1rem; align-self:start; font-size:.92rem; }
-nav.toc h2 { font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); margin:0 0 .5rem; border:0; padding:0; }
-nav.toc ul { list-style:none; margin:0; padding:0; }
-nav.toc a { display:block; padding:.3rem .6rem; border-left:3px solid transparent; color:var(--ink); text-decoration:none; }
-nav.toc a:hover, nav.toc a.on { border-left-color:var(--gold); background:var(--sand); }
-main { min-width:0; }
-main > h1 { display:none; }
-h2 { font-family:Georgia, serif; color:var(--navy); font-size:1.7rem; margin:2.8rem 0 .8rem; padding-bottom:.35rem; border-bottom:2px solid var(--sand2); }
-main > h2:first-of-type { margin-top:0; }
-h3 { color:var(--navy); font-size:1.2rem; margin:1.8rem 0 .5rem; }
-a { color:#2c5a8a; }
+header.hero { background:linear-gradient(135deg, var(--navy), var(--navy2)); color:#fff; padding:1.4rem 1.25rem 1.2rem; }
+header.hero .wrap { max-width:1100px; margin:0 auto; }
+header.hero a { color:#fff; text-decoration:none; }
+header.hero .t { font-family:Georgia, "Times New Roman", serif; font-size:clamp(1.4rem, 3.4vw, 2rem); margin:0; font-weight:bold; }
+header.hero p { margin:.1rem 0 0; opacity:.85; font-size:.95rem; }
+nav.menu { position:sticky; top:0; z-index:20; background:var(--navy); box-shadow:0 2px 6px rgba(0,0,0,.2); }
+nav.menu .wrap { max-width:1100px; margin:0 auto; padding:0 .75rem; }
+nav.menu .toggle { display:none; background:none; border:0; color:#fff; font:inherit; padding:.7rem .5rem; cursor:pointer; }
+nav.menu ul.top { list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; }
+nav.menu ul.top > li { position:relative; }
+nav.menu ul.top > li > a { display:block; padding:.65rem .7rem; color:#e8eef6; text-decoration:none; font-size:.93rem; white-space:nowrap; border-bottom:3px solid transparent; }
+nav.menu ul.top > li > a:hover, nav.menu ul.top > li:focus-within > a { background:rgba(255,255,255,.1); color:#fff; }
+nav.menu ul.top > li.on > a { color:#fff; border-bottom-color:var(--gold); }
+nav.menu .caret { font-size:.75em; opacity:.8; }
+nav.menu ul.sub { display:none; position:absolute; left:0; top:100%; min-width:21rem; list-style:none; margin:0; padding:.35rem 0; background:#fff; border-radius:0 0 8px 8px; box-shadow:0 8px 20px rgba(0,0,0,.2); }
+nav.menu li.has-sub:hover > ul.sub, nav.menu li.has-sub:focus-within > ul.sub { display:block; }
+nav.menu ul.sub a { display:grid; grid-template-columns:5.8rem 1fr; gap:.4rem; padding:.4rem .9rem; color:var(--ink); text-decoration:none; font-size:.9rem; line-height:1.35; }
+nav.menu ul.sub a b { color:var(--navy); }
+nav.menu ul.sub a span { color:var(--muted); }
+nav.menu ul.sub a:hover, nav.menu ul.sub a[aria-current] { background:var(--sand); }
+main { max-width:1100px; margin:0 auto; padding:1.2rem 1.25rem 2rem; }
+.content { max-width:860px; }
+.crumb { margin:.6rem 0 0; font-size:.9rem; color:var(--muted); }
+.crumb a { color:var(--muted); }
+h1 { font-family:Georgia, serif; color:var(--navy); font-size:clamp(1.6rem, 3.4vw, 2.1rem); line-height:1.25; margin:.6rem 0 1rem; padding-bottom:.4rem; border-bottom:2px solid var(--sand2); }
+h2 { font-family:Georgia, serif; color:var(--navy); font-size:1.35rem; margin:2rem 0 .5rem; }
+h3 { color:var(--navy); font-size:1.15rem; margin:1.6rem 0 .4rem; }
+a { color:var(--navy2); }
 figure { margin:1.2rem 0; }
 figure img { max-width:100%; height:auto; display:block; border-radius:6px; box-shadow:0 1px 4px rgba(0,0,0,.12); }
 .tw { overflow-x:auto; margin:1rem 0; }
@@ -36,29 +48,47 @@ thead th { background:var(--sand); color:var(--navy); }
 li.check { list-style:none; margin-left:-1.4rem; }
 li.check input { margin-right:.5rem; transform:scale(1.15); accent-color:var(--gold); }
 li.check.done { color:var(--muted); text-decoration:line-through; }
-footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 1rem; }
-.top { position:fixed; right:1rem; bottom:1rem; background:var(--navy); color:#fff; border-radius:50%; width:2.6rem; height:2.6rem; display:grid; place-items:center; text-decoration:none; box-shadow:0 2px 6px rgba(0,0,0,.25); }
-@media (max-width:860px) {
-  .layout { grid-template-columns:1fr; gap:1rem; }
-  nav.toc { position:static; background:var(--sand); border-radius:8px; padding:.8rem; }
-  nav.toc ul { columns:2; }
+nav.pager { display:flex; justify-content:space-between; gap:1rem; margin:.4rem 0; }
+nav.pager.bottom { margin-top:2.5rem; padding-top:1rem; border-top:2px solid var(--sand2); }
+nav.pager a { flex:0 1 48%; display:block; padding:.55rem .8rem; background:#fff; border:1px solid var(--sand2); border-radius:8px; text-decoration:none; color:var(--navy); font-size:.95rem; line-height:1.3; }
+nav.pager a:hover { background:var(--sand); }
+nav.pager a small { display:block; color:var(--muted); font-size:.78rem; text-transform:uppercase; letter-spacing:.06em; margin-bottom:.15rem; }
+nav.pager a.next { text-align:right; margin-left:auto; }
+footer { text-align:center; color:var(--muted); font-size:.85rem; padding:1.5rem 1rem 2.5rem; }
+@media (max-width:820px) {
+  nav.menu .toggle { display:block; }
+  nav.menu ul.top { display:none; flex-direction:column; padding-bottom:.5rem; }
+  nav.menu.open ul.top { display:flex; }
+  nav.menu ul.top > li > a { border-bottom:0; border-left:3px solid transparent; }
+  nav.menu ul.top > li.on > a { border-left-color:var(--gold); }
+  nav.menu ul.sub { display:block; position:static; min-width:0; box-shadow:none; background:rgba(255,255,255,.06); border-radius:0; padding:0 0 .3rem 1rem; }
+  nav.menu ul.sub a { color:#dfe7f1; }
+  nav.menu ul.sub a b { color:#fff; }
+  nav.menu ul.sub a span { color:#b9c6d6; }
+  nav.menu ul.sub a:hover, nav.menu ul.sub a[aria-current] { background:rgba(255,255,255,.12); }
+  nav.pager a { font-size:.88rem; }
 }
 @media print {
-  nav.toc, .top, header.hero { display:none; } .layout { display:block; } main > h1 { display:block; }
-  h2 { break-before:page; } figure, tr { break-inside:avoid; }
+  nav.menu, nav.pager, header.hero { display:none; }
+  figure, tr { break-inside:avoid; }
 }
 </style>
+<script>(function(){var m={"trip-at-a-glance": "index.html", "flights": "index.html#flights", "where-you-sleep": "index.html#where-you-sleep", "day-by-day": "index.html#day-by-day", "bookings": "index.html#bookings", "connecting-at-london-heathrow": "heathrow.html", "before-you-leave-dallas-and-cairo": "heathrow.html#before-you-leave-dallas-and-cairo", "outbound-terminal-3-to-terminal-5-tue-14-sep": "heathrow.html#outbound-terminal-3-to-terminal-5-tue-14-sep", "return-terminal-5-to-terminal-3-thu-23-sep": "heathrow.html#return-terminal-5-to-terminal-3-thu-23-sep", "if-something-goes-wrong": "heathrow.html#if-something-goes-wrong", "what-to-expect": "what-to-expect.html", "weather": "weather.html", "money": "money.html", "currency": "money.html#currency", "where-to-get-pounds": "money.html#where-to-get-pounds", "suggested-budget-per-person-beyond-what-is-prepaid": "money.html#suggested-budget-per-person-beyond-what-is-prepaid", "cards": "money.html#cards", "tips-and-gratuities": "tips.html", "packing-list": "packing.html", "documents-and-money": "packing.html#documents-and-money", "clothing-for-10-days": "packing.html#clothing-for-10-days", "health-and-comfort": "packing.html#health-and-comfort", "gear": "packing.html#gear", "leave-at-home": "packing.html#leave-at-home", "gotchas-and-cautions": "cautions.html", "before-you-go": "cautions.html#before-you-go", "hustles-and-scams": "cautions.html#hustles-and-scams", "health-and-safety": "cautions.html#health-and-safety", "daily-briefings": "daily.html", "tue-14-sep-arrival-in-cairo": "day-14-sep.html", "wed-15-sep-free-day-in-cairo": "day-15-sep.html", "thu-16-sep-pyramids-of-giza-the-sphinx-and-the-citadel": "day-16-sep.html", "fri-17-sep-fly-to-aswan-philae-temple-and-the-high-dam": "day-17-sep.html", "sat-18-sep-abu-simbel-and-boarding-the-ms-esplanade": "day-18-sep.html", "sun-19-sep-kom-ombo-and-edfu-sailing-north": "day-19-sep.html", "mon-20-sep-luxor-west-bank-and-luxor-temple": "day-20-sep.html", "tue-21-sep-karnak-temple-then-fly-to-cairo": "day-21-sep.html", "wed-22-sep-the-grand-egyptian-museum-and-khan-el-khalili": "day-22-sep.html", "thu-23-sep-home": "day-23-sep.html", "sources": "sources.html", "appendix-step-enrollment-details": "step.html", "trip-schedule": "step.html#trip-schedule", "stay-1-cairo-marriott-1417-sep": "step.html#stay-1-cairo-marriott-1417-sep", "stay-2-tolip-aswan-hotel-1718-sep": "step.html#stay-2-tolip-aswan-hotel-1718-sep", "stay-3-ms-esplanade-nile-cruise-1821-sep": "step.html#stay-3-ms-esplanade-nile-cruise-1821-sep", "stay-4-jw-marriott-hotel-cairo-2123-sep": "step.html#stay-4-jw-marriott-hotel-cairo-2123-sep", "emergency-contacts-in-egypt": "step.html#emergency-contacts-in-egypt"},h=location.hash.slice(1);if(h&&m[h]&&!document.getElementById(h))location.replace(m[h]);})();</script>
 </head>
 <body>
 <header class="hero"><div class="wrap">
-<h1>Egypt Trip Briefing Book</h1>
+<a href="index.html" class="t">Egypt Trip Briefing Book</a>
 <p>Cairo · Aswan · Nile cruise · Luxor — 13–23 September 2027</p>
 </div></header>
-<div class="layout">
-<nav class="toc"><h2>Contents</h2><ul><li><a href="#trip-at-a-glance">Trip at a glance</a></li><li><a href="#connecting-at-london-heathrow">Connecting at London Heathrow</a></li><li><a href="#what-to-expect">What to expect</a></li><li><a href="#weather">Weather</a></li><li><a href="#money">Money</a></li><li><a href="#tips-and-gratuities">Tips and gratuities</a></li><li><a href="#packing-list">Packing list</a></li><li><a href="#gotchas-and-cautions">Gotchas and cautions</a></li><li><a href="#daily-briefings">Daily briefings</a></li><li><a href="#sources">Sources</a></li><li><a href="#appendix-step-enrollment-details">Appendix: STEP enrollment details</a></li></ul></nav>
+<nav class="menu" aria-label="Sections"><div class="wrap">
+<button class="toggle" aria-expanded="false">☰ Menu</button>
+<ul class="top"><li class="on"><a href="index.html" aria-current="page">At a glance</a></li><li><a href="heathrow.html">Heathrow</a></li><li><a href="what-to-expect.html">What to expect</a></li><li><a href="weather.html">Weather</a></li><li><a href="money.html">Money</a></li><li><a href="tips.html">Tips</a></li><li><a href="packing.html">Packing</a></li><li><a href="cautions.html">Cautions</a></li><li class="has-sub"><a href="daily.html" aria-haspopup="true">Daily briefings <span class="caret">▾</span></a><ul class="sub"><li><a href="daily.html"><b>Overview</b> <span>Route map and restrooms</span></a></li><li><a href="day-14-sep.html"><b>Tue 14 Sep</b> <span>Arrival in Cairo</span></a></li><li><a href="day-15-sep.html"><b>Wed 15 Sep</b> <span>Free day in Cairo</span></a></li><li><a href="day-16-sep.html"><b>Thu 16 Sep</b> <span>Pyramids of Giza, the Sphinx, and the Citadel</span></a></li><li><a href="day-17-sep.html"><b>Fri 17 Sep</b> <span>Fly to Aswan: Philae Temple and the High Dam</span></a></li><li><a href="day-18-sep.html"><b>Sat 18 Sep</b> <span>Abu Simbel and boarding the MS Esplanade</span></a></li><li><a href="day-19-sep.html"><b>Sun 19 Sep</b> <span>Kom Ombo and Edfu, sailing north</span></a></li><li><a href="day-20-sep.html"><b>Mon 20 Sep</b> <span>Luxor West Bank and Luxor Temple</span></a></li><li><a href="day-21-sep.html"><b>Tue 21 Sep</b> <span>Karnak Temple, then fly to Cairo</span></a></li><li><a href="day-22-sep.html"><b>Wed 22 Sep</b> <span>The Grand Egyptian Museum and Khan el-Khalili</span></a></li><li><a href="day-23-sep.html"><b>Thu 23 Sep</b> <span>Home</span></a></li></ul></li><li><a href="sources.html">Sources</a></li><li><a href="step.html">STEP</a></li></ul>
+</div></nav>
 <main>
-<h1 id="egypt-trip-briefing-book-september-2027">Egypt Trip Briefing Book — September 2027</h1>
-<h2 id="trip-at-a-glance">Trip at a glance</h2>
+<nav class="pager top" aria-label="Previous and next"><span></span><a class="next" href="heathrow.html" rel="next"><small>Next →</small>Connecting at London Heathrow</a></nav>
+<div class="content">
+
+<h1>Trip at a glance</h1>
 <p>Two travelers, Tuesday 14 to Thursday 23 September 2027: Gate 1 Travel's <strong>10 Day Classic Egypt with 3 Day Nile Cruise (MS Esplanade)</strong>, with flights on American / British Airways via London. The tour starts in Cairo with the Pyramids, flies south to Aswan, sails the Nile to Luxor for three nights, and ends with two more nights in Cairo.</p>
 <p>You land a day ahead of the group (an extra Cairo night is booked), so you get a free day to recover before the tour's welcome meeting.</p>
 <h3 id="flights">Flights</h3>
@@ -244,862 +274,37 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; padding:2rem 1
 <li>Travel protection plus Cancel For Any Reason (to 72 hours before departure) is on the reservation.</li>
 <li>Gate 1 includes 18 meals (9 breakfasts, 4 lunches, 5 dinners), entrance fees for included sites, and tips for porters, wait staff and local guides on included sightseeing.</li>
 </ul>
-<h2 id="connecting-at-london-heathrow">Connecting at London Heathrow</h2>
-<p>Both London connections are airside transfers between Terminal 3 (American) and Terminal 5 (British Airways): follow the purple <strong>Flight Connections</strong> signs, take the free connections bus, and clear one security check. You never pass UK immigration or collect bags. British Airways puts the minimum T3–T5 connection at about 90 minutes (<a target="_blank" rel="noopener" href="https://www.britishairways.com/assets/pdfs/information/airport-information/lhr-connections/LHR-Flight-connections_Terminal-3-to-Terminal-5.pdf">BA, T3 to T5</a>); you have 3 h 50 m going out and 3 h 20 m coming home.</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Direction</th>
-<th>Arrive</th>
-<th>Depart</th>
-<th>Time to connect</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Outbound, Tue 14 Sep</td>
-<td>AA 50 from Dallas/Fort Worth, 6:20 AM, Terminal 3</td>
-<td>AA 7024 (BA) to Cairo, 10:10 AM, Terminal 5</td>
-<td>3 h 50 m</td>
-</tr>
-<tr>
-<td>Return, Thu 23 Sep</td>
-<td>AA 6609 (BA) from Cairo, 11:05 AM, Terminal 5</td>
-<td>AA 79 to Dallas/Fort Worth, 2:25 PM, Terminal 3</td>
-<td>3 h 20 m</td>
-</tr>
-</tbody>
-</table></div>
-<p>Terminals are assigned by the airline and occasionally change, so confirm them on your boarding passes and in the American app the day before each flight.</p>
-<h3 id="before-you-leave-dallas-and-cairo">Before you leave Dallas and Cairo</h3>
-<ul>
-<li>At check-in, ask for <strong>both boarding passes</strong> and confirm your bags are tagged through to the final airport (CAI going out, DFW coming home).</li>
-<li>Keep anything you need for a long morning in your carry-on: medicines, chargers, a pen, and a sealed bag for liquids.</li>
-<li>Liquids in carry-on: containers of 100 ml or less in one clear bag. Duty-free liquids must stay sealed in the shop's tamper-evident bag with the receipt inside.</li>
-</ul>
-<h3 id="outbound-terminal-3-to-terminal-5-tue-14-sep">Outbound: Terminal 3 to Terminal 5 (Tue 14 Sep)</h3>
-<ol>
-<li><strong>Leave the aircraft and follow the purple "Flight Connections" signs.</strong> Do not follow "Arrivals" or "UK Border": that takes you out of the airport and through immigration.</li>
-<li><strong>Board the free Flight Connections bus to Terminal 5.</strong> Buses run about every 6–10 minutes and are step-free; the ride is roughly 10–15 minutes.</li>
-<li><strong>Connections check and security at Terminal 5.</strong> Staff check your passport and boarding pass and take a facial photo, then you go through security screening. Fast Track lanes are for premium-cabin and airline-elite travelers.</li>
-<li><strong>No boarding pass for the Cairo flight?</strong> The British Airways customer service desk is in the Terminal 5 connections area, before security.</li>
-<li><strong>Find your gate.</strong> Terminal 5 has A gates in the main building and B and C gates in satellite buildings reached by a short underground train. Gates for the Cairo flight usually appear on the screens about an hour before departure; allow 10–15 minutes to reach a B or C gate.</li>
-<li><strong>Be at the gate early.</strong> BA closes the gate 20 minutes before departure. With an early arrival you have time for breakfast and a rest.</li>
-</ol>
-<h3 id="return-terminal-5-to-terminal-3-thu-23-sep">Return: Terminal 5 to Terminal 3 (Thu 23 Sep)</h3>
-<ol>
-<li><strong>Leave the aircraft and follow the purple "Flight Connections" signs</strong> in Terminal 5.</li>
-<li><strong>Board the free Flight Connections bus to Terminal 3.</strong></li>
-<li><strong>Connections check and security at Terminal 3</strong>, as on the way out. The BA customer service desk in Terminal 3 is after the connections security check; American's own transfer desk is also in Terminal 3.</li>
-<li><strong>Find your gate for the Dallas flight.</strong> Gates in Terminal 3 can be a 10–20 minute walk, and flights to the U.S. sometimes have an extra document check at the gate, so head down when the gate is shown.</li>
-</ol>
-<h3 id="if-something-goes-wrong">If something goes wrong</h3>
-<ul>
-<li><strong>Late inbound flight:</strong> both connections are on one ticket, so the airline rebooks you if you miss the onward flight. Go to the airline's transfer desk rather than leaving the airport.</li>
-<li><strong>Bags:</strong> they are checked through; do not go to baggage reclaim in London.</li>
-<li><strong>Help:</strong> Heathrow staff and the airline transfer desks can direct you. If you need a wheelchair or other assistance, book it with American at least 48 hours ahead; it covers both terminals.</li>
-</ul>
-<p>Sources: <a target="_blank" rel="noopener" href="https://www.britishairways.com/content/en/us/information/airport-information/flight-connections">British Airways flight connections</a>, <a target="_blank" rel="noopener" href="https://www.britishairways.com/assets/pdfs/information/airport-information/lhr-connections/LHR-Flight-connections_Terminal-5-to-Terminal-3.pdf">BA, T5 to T3</a>.</p>
-<h2 id="what-to-expect">What to expect</h2>
-<p>Expect early starts, real heat, lots of standing in sun, a visible security presence and constant small-cash transactions — and some of the most astonishing places on earth. Gate 1 describes the pace as 3–4 hours of walking on sightseeing days on uneven ground, steep steps and slopes, with several pre-dawn wake-ups for domestic flights and to beat the midday sun (<a target="_blank" rel="noopener" href="https://www.gate1travel.com/tour/egypt-tours-10deg3dcesp27.aspx">Gate 1</a>).</p>
-<ul>
-<li><strong>Security.</strong> The U.S. State Department rates Egypt Level 2, "Exercise Increased Caution," with "Do Not Travel" only for North and Middle Sinai and parts of the Western Desert — none of which this tour visits (<a target="_blank" rel="noopener" href="https://osac.gov/Content/Report/f9535564-b44b-40f6-971b-1c31033d9a55">OSAC, May 2026</a>). Tour coaches travel with an armed escort, and you pass metal detectors at hotels and every site. Recheck the advisory a month before departure and enroll both travelers in <a target="_blank" rel="noopener" href="https://step.state.gov">STEP</a>.</li>
-<li><strong>Pace.</strong> Touring often starts at 6–7 AM and stops in the early afternoon; afternoons are for rest. The ship has stairs only, and the Philae motorboat needs a steady step.</li>
-<li><strong>Traffic.</strong> Cairo traffic is severe. A 15 km drive can take an hour; build slack around anything you schedule yourself.</li>
-<li><strong>People.</strong> Egyptians are warm and curious, and English is common in tourist areas. Vendors and touts are persistent; a firm, smiling "La, shukran" (no, thank you) and walking on is the norm.</li>
-<li><strong>Dress.</strong> Modest is respectful and cooler: loose long trousers or knee-covering shorts and sleeved shirts. Mosques require covered shoulders and knees (women also cover hair) and shoes off.</li>
-<li><strong>Food and water.</strong> Drink only sealed bottled water (the ship and hotels supply it), skip ice from street vendors, and favor cooked food and fruit you peel. Hotel and ship food is buffet-style and generally safe; most travelers still get a day of stomach trouble, so pack remedies.</li>
-<li><strong>Time zone.</strong> Egypt is on summer time (UTC+3) in September: 8 hours ahead of Dallas.</li>
-<li><strong>Power.</strong> 220 V, European two-pin plugs (types C and F). Most phone and laptop chargers are dual-voltage; bring adapters.</li>
-<li><strong>Phones.</strong> Check your carrier's Egypt day pass or buy an eSIM before you go; hotel and ship Wi-Fi is slow.</li>
-<li><strong>Weekend.</strong> Friday is the Muslim holy day; some shops and offices close and the call to prayer sounds five times a day.</li>
-<li><strong>Entry.</strong> U.S. passports need 6+ months validity and a tourist visa: an e-visa from the official portal <a target="_blank" rel="noopener" href="https://visa2egypt.gov.eg">visa2egypt.gov.eg</a> before you fly, or a visa on arrival at Cairo airport paid in clean U.S. cash (<a target="_blank" rel="noopener" href="https://blog.wego.com/egypt-evisa/">Wego</a>). Fees have been rising (about $30 in 2026, with a further rise reported for January 2027), so check the portal close to departure.</li>
-</ul>
-<h2 id="weather">Weather</h2>
-<p>Hot and bone-dry everywhere, hottest in the south: plan on mid-90s °F in Cairo and around 100–105 °F in Aswan and Luxor, with essentially zero chance of rain. Mid-September is the tail of summer; it is a little cooler by the 23rd than on the 13th.</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Place (your dates)</th>
-<th>Typical high</th>
-<th>Typical low</th>
-<th>What it feels like</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Cairo (14–17, 21–23 Sep)</td>
-<td>91–95 °F (33–35 °C)</td>
-<td>70–72 °F (21–22 °C)</td>
-<td>Humid by Egyptian standards; smoggy haze is common</td>
-</tr>
-<tr>
-<td>Aswan (17–18 Sep)</td>
-<td>102–105 °F (39–41 °C)</td>
-<td>74–79 °F (23–26 °C)</td>
-<td>Desert heat; very dry, intense sun off the stone</td>
-</tr>
-<tr>
-<td>Luxor and the Nile (19–21 Sep)</td>
-<td>99–103 °F (37–39 °C)</td>
-<td>73–75 °F (23–24 °C)</td>
-<td>Hot by 10 AM; breezy and pleasant on deck at dusk</td>
-</tr>
-</tbody>
-</table></div>
-<p>Sources: <a target="_blank" rel="noopener" href="https://weatherspark.com/m/97258/9/Average-Weather-in-September-in-Luxor-Egypt">WeatherSpark, Luxor</a>, <a target="_blank" rel="noopener" href="https://weather-and-climate.com/averages-Egypt-September">weather-and-climate.com</a>, <a target="_blank" rel="noopener" href="https://wanderlog.com/weather/79355/9">Wanderlog, Aswan</a>.</p>
-<p>What it means for you:</p>
-<ul>
-<li>The heat is why touring starts at dawn. Inside tombs and temple halls it can feel hotter and stuffier than outside.</li>
-<li>Drink before you are thirsty: a liter of water per two hours outdoors is a sensible target, plus electrolytes.</li>
-<li>Sun is overhead and reflected off pale stone and sand: hat, sunglasses and SPF 50 are essential, not optional.</li>
-<li>Coaches, hotels and the ship are heavily air-conditioned; a light layer is welcome indoors and on dawn departures.</li>
-<li>Sunrise is about 5:40 AM and sunset about 5:50 PM local time, so days are shorter than a Texas September.</li>
-</ul>
-<h2 id="money">Money</h2>
-<p>Bring about <strong>$600–800 per person in cash</strong>, mostly crisp U.S. dollars in small bills, plus a no-foreign-fee credit card and a debit card for ATMs. Egypt runs on cash for tips, snacks, restrooms and markets; cards work at hotels, the ship, museums and larger shops.</p>
-<h3 id="currency">Currency</h3>
-<ul>
-<li>Local money is the Egyptian pound (EGP, written LE or E£). In late 2026 one dollar bought roughly 50–56 pounds (<a target="_blank" rel="noopener" href="https://wise.com/au/currency-converter/usd-to-egp-rate">Wise</a>); recheck before you go. A handy rule: 50 LE ≈ $1, 500 LE ≈ $10.</li>
-<li>Notes come in 5, 10, 20, 50, 100 and 200 LE. Small notes are scarce and precious — hoard 10s, 20s and 50s for tips.</li>
-<li>U.S. dollars are widely accepted for larger tips and at bazaars, but only clean, untorn, recent-series bills. Banks and vendors refuse marked or damaged notes.</li>
-<li>Visa on arrival, if you use it instead of the e-visa, is U.S. cash only at the airport bank counter.</li>
-</ul>
-<h3 id="where-to-get-pounds">Where to get pounds</h3>
-<ol>
-<li>Change $100–200 each at the bank counters in Cairo arrivals, or use an ATM inside the airport.</li>
-<li>Top up at bank ATMs (Banque Misr, National Bank of Egypt, CIB) inside hotels or malls rather than stand-alone street machines.</li>
-<li>Ask the hotel front desk to break 200 LE notes into 10s and 20s.</li>
-<li>Spend or change remaining pounds before leaving; they are hard to change back in the U.S.</li>
-</ol>
-<h3 id="suggested-budget-per-person-beyond-what-is-prepaid">Suggested budget per person (beyond what is prepaid)</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Item</th>
-<th>Estimate</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Tips (see next section)</td>
-<td>$130–170</td>
-<td>Tour manager, driver, ship crew, small baksheesh</td>
-</tr>
-<tr>
-<td>Meals not included (about 5 lunches, 4 dinners)</td>
-<td>$150–250</td>
-<td>Hotel restaurants cost more than local ones</td>
-</tr>
-<tr>
-<td>Drinks</td>
-<td>$50–100</td>
-<td>Beer $4–8, wine by the glass $8–15 at hotels and on board</td>
-</tr>
-<tr>
-<td>Visa</td>
-<td>~$30–35</td>
-<td>Price rising; check the official portal</td>
-</tr>
-<tr>
-<td>Water, snacks, restrooms, photo fees</td>
-<td>$40–60</td>
-<td>Restroom attendants expect 5–10 LE</td>
-</tr>
-<tr>
-<td>Souvenirs</td>
-<td>Your call</td>
-<td>Bargain hard; see cautions</td>
-</tr>
-</tbody>
-</table></div>
-<p>Optional tours booked before travel cost less than buying them on the spot, where Gate 1 notes prices can run 10% or more higher.</p>
-<h3 id="cards">Cards</h3>
-<ul>
-<li>Tell your bank and card issuers your travel dates.</li>
-<li>When a terminal asks "pay in USD or EGP?", choose EGP; the dollar option uses a poor conversion rate.</li>
-<li>Carry one card and the day's cash in a front pocket or money belt; leave the backup card and most cash in the room safe.</li>
-</ul>
-<h2 id="tips-and-gratuities">Tips and gratuities</h2>
-<p>Budget roughly <strong>$140–170 per person</strong> for tips across the trip. Gate 1 already covers tips for porters, restaurant wait staff and local guides on <em>included</em> sightseeing; you tip the Tour Manager, the coach driver, guides on <em>optional</em> tours, the ship crew pool and the many small services along the way (<a target="_blank" rel="noopener" href="https://www.gate1travel.com/tour/egypt-tours-10deg3dcesp27.aspx">Gate 1</a>). Gate 1's own suggested amounts arrive with your final documents — use those if they differ from the guide below.</p>
-<p>Tipping (<em>baksheesh</em>) is part of how tourism workers earn a living in Egypt, not an optional extra (<a target="_blank" rel="noopener" href="https://pureniletours.com/tipping-in-egypt/">Pure Nile Tours</a>).</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Who</th>
-<th>Suggested, per person</th>
-<th>When</th>
-<th>Pay in</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Gate 1 Tour Manager (with you throughout)</td>
-<td>$5–7 per day (~$50–60 total)</td>
-<td>Last evening, in an envelope</td>
-<td>USD</td>
-</tr>
-<tr>
-<td>Coach driver</td>
-<td>$2–3 per day (~$20–25 total)</td>
-<td>End of tour, or when the driver changes</td>
-<td>USD or EGP</td>
-</tr>
-<tr>
-<td>Nile cruise crew pool</td>
-<td>$5–10 per night (~$15–30)</td>
-<td>Envelope at reception, last night</td>
-<td>USD or EGP</td>
-</tr>
-<tr>
-<td>Local guides on optional tours (Citadel, West Bank)</td>
-<td>$3–5 per tour</td>
-<td>End of each tour</td>
-<td>EGP</td>
-</tr>
-<tr>
-<td>Hotel housekeeping</td>
-<td>20–50 LE per night</td>
-<td>On the pillow, daily</td>
-<td>EGP</td>
-</tr>
-<tr>
-<td>Restroom attendants</td>
-<td>5–10 LE</td>
-<td>Each visit</td>
-<td>EGP</td>
-</tr>
-<tr>
-<td>Site guards who unlock a view or pose for a photo</td>
-<td>20–50 LE, only if you accepted</td>
-<td>On the spot</td>
-<td>EGP</td>
-</tr>
-<tr>
-<td>Bar and restaurant meals you pay for</td>
-<td>10% if no service charge is shown</td>
-<td>With the bill</td>
-<td>EGP</td>
-</tr>
-</tbody>
-</table></div>
-<p>How to make it painless:</p>
-<ul>
-<li>Prepare labeled envelopes before the trip with the Tour Manager, driver and crew amounts.</li>
-<li>Keep a "tip pocket" of 10s and 20s separate from your wallet so you never flash a wad of cash.</li>
-<li>Never tip in coins, and never tip in foreign coins at all.</li>
-<li>A tip for a service you did not ask for is not owed; a polite "la, shukran" before it starts is the way to avoid the awkward moment.</li>
-</ul>
-<h2 id="packing-list">Packing list</h2>
-<p>Pack light, breathable and modest, in one checked bag each plus a daypack: you move hotels four times and the domestic flights may enforce tighter limits than your international tickets (confirm Gate 1's domestic allowance — often about 44 lb / 20 kg). Laundry is available on the ship and at the hotels.</p>
-<h3 id="documents-and-money">Documents and money</h3>
-<ul>
-<li class="check"><input type="checkbox">Passports (6+ months validity) and photocopies, stored separately</li>
-<li class="check"><input type="checkbox">Printed e-visa (if obtained) and Gate 1 documents</li>
-<li class="check"><input type="checkbox">Travel insurance card and policy number</li>
-<li class="check"><input type="checkbox">Clean, crisp USD in small bills; labeled tip envelopes</li>
-<li class="check"><input type="checkbox">Two credit cards and a debit card, stored separately</li>
-<li class="check"><input type="checkbox">Money belt or neck pouch</li>
-</ul>
-<h3 id="clothing-for-10-days">Clothing (for 10 days)</h3>
-<ul>
-<li class="check"><input type="checkbox">4–5 lightweight, quick-dry shirts with sleeves (linen or technical fabric)</li>
-<li class="check"><input type="checkbox">2–3 pairs of long, loose trousers; one pair of knee-length shorts for the ship</li>
-<li class="check"><input type="checkbox">A light long-sleeve layer or scarf for air-conditioning and mosques</li>
-<li class="check"><input type="checkbox">Broad-brimmed hat with a chin strap (the Nile breeze takes hats)</li>
-<li class="check"><input type="checkbox">Broken-in walking shoes with good grip, plus sandals</li>
-<li class="check"><input type="checkbox">Swimsuit for the ship's pool</li>
-<li class="check"><input type="checkbox">One smart-casual outfit for the welcome and farewell dinners</li>
-<li class="check"><input type="checkbox">Socks that wick sweat; sleepwear</li>
-</ul>
-<h3 id="health-and-comfort">Health and comfort</h3>
-<ul>
-<li class="check"><input type="checkbox">Prescription medicines in original bottles, plus copies of prescriptions</li>
-<li class="check"><input type="checkbox">Stomach kit: loperamide (Imodium), rehydration salts, and ask your doctor about a travel antibiotic</li>
-<li class="check"><input type="checkbox">Sunscreen SPF 50, lip balm with SPF, after-sun gel</li>
-<li class="check"><input type="checkbox">Insect repellent (mosquitoes along the Nile at dusk)</li>
-<li class="check"><input type="checkbox">Hand sanitizer and a pack of tissues (restrooms often lack paper)</li>
-<li class="check"><input type="checkbox">Electrolyte tablets and a reusable insulated water bottle</li>
-<li class="check"><input type="checkbox">Polarized sunglasses and a spare pair</li>
-<li class="check"><input type="checkbox">Small first-aid kit with blister pads</li>
-<li class="check"><input type="checkbox">Earplugs and eye mask (call to prayer, ship engines, overnight flight)</li>
-</ul>
-<h3 id="gear">Gear</h3>
-<ul>
-<li class="check"><input type="checkbox">Plug adapters for European two-pin sockets; a small power strip</li>
-<li class="check"><input type="checkbox">Phone, chargers and a power bank for long touring days</li>
-<li class="check"><input type="checkbox">Small flashlight or phone light for dim tomb corridors</li>
-<li class="check"><input type="checkbox">Binoculars or a phone zoom for temple ceilings and hieroglyphs</li>
-<li class="check"><input type="checkbox">Daypack that zips closed</li>
-<li class="check"><input type="checkbox">Ziplock bags for phones and documents against dust</li>
-<li class="check"><input type="checkbox">A packable tote for purchases</li>
-</ul>
-<h3 id="leave-at-home">Leave at home</h3>
-<ul>
-<li class="check"><input type="checkbox">Drones — banned without a permit and confiscated at customs</li>
-<li class="check"><input type="checkbox">Professional camera tripods and large lenses (fees or bans at many sites)</li>
-<li class="check"><input type="checkbox">Expensive jewelry and watches</li>
-<li class="check"><input type="checkbox">Camouflage or military-style clothing</li>
-</ul>
-<h2 id="gotchas-and-cautions">Gotchas and cautions</h2>
-<p>The real risks on this trip are heat, stomach trouble and being hustled for money — not crime or violence. Stay with the group at the big sites, say no early and firmly, and keep cash for the day separate from your reserve.</p>
-<h3 id="before-you-go">Before you go</h3>
-<ul>
-<li><strong>Open items on the booking.</strong> The 14 Sep Cairo pre-night was "on request" at booking; confirm it. Ask Gate 1 whether Abu Simbel is included on 18 Sep or optional, and add the Grand Egyptian Museum optional for 22 Sep.</li>
-<li><strong>Final payment.</strong> Due 16 June 2027.</li>
-<li><strong>Visa.</strong> Use only the official portal <a target="_blank" rel="noopener" href="https://visa2egypt.gov.eg">visa2egypt.gov.eg</a>. Look-alike sites charge $50–100 more for the same visa.</li>
-<li><strong>London connections.</strong> Both Heathrow connections are on one ticket and stay airside, so a UK ETA is not currently required (<a target="_blank" rel="noopener" href="https://www.visaverge.com/travel/us-citizens-transiting-heathrow-wont-need-eta-for-connecting-flights/">VisaVerge</a>). A UK ETA (about £16, valid two years) is cheap insurance if a missed connection forces an overnight in London.</li>
-<li><strong>Medicines.</strong> Some common medicines (codeine, tramadol, ADHD stimulants, strong sleeping pills) are tightly controlled in Egypt. Carry them in original packaging with a doctor's letter, and only the quantity you need.</li>
-<li><strong>Drones.</strong> Banned without a permit; they are confiscated at the airport.</li>
-</ul>
-<h3 id="hustles-and-scams">Hustles and scams</h3>
-<ul>
-<li><strong>Camels and horses at Giza.</strong> A "one dollar photo" or "free" ride turns into a demand for far more before they let you down. The handler may walk a camel into your photo, then ask for payment. Agree the full price, in which currency, for both people, before you touch an animal — or simply don't (<a target="_blank" rel="noopener" href="https://www.inyourpocket.com/egypt/articles/common-egypt-travel-scams-and-how-to-avoid-them">In Your Pocket</a>).</li>
-<li><strong>Fake officials.</strong> Men in plain clothes ask to "check your ticket" or offer to show a secret spot. Show tickets only at official gates, and stay with your guide.</li>
-<li><strong>"It's closed today."</strong> Anyone not in uniform telling you a site is closed is steering you to a shop.</li>
-<li><strong>"Gifts."</strong> A scarab or headscarf pressed into your hand is not free. Hand it back.</li>
-<li><strong>Shopping stops.</strong> The tour visits a carpet school, a perfume shop, a papyrus demonstration and a gold shop. They are pleasant but carry commissions; there is no obligation to buy, and prices are negotiable. Real papyrus feels fibrous and holds up when gently rolled; banana-leaf fakes crack.</li>
-<li><strong>Bazaars.</strong> At Khan el-Khalili, the first price is often three to five times the fair one. Decide what it is worth to you, offer well below, and be ready to walk.</li>
-<li><strong>Taxis.</strong> Use Uber or Careem in Cairo rather than street taxis; prices are fixed and tracked.</li>
-<li><strong>Antiquities.</strong> Anything sold as a genuine ancient artifact is either fake or illegal to export.</li>
-</ul>
-<h3 id="health-and-safety">Health and safety</h3>
-<ul>
-<li><strong>Heat.</strong> Headache, dizziness, nausea or stopping sweating are warning signs of heat exhaustion. Get into shade, drink, and tell the Tour Manager.</li>
-<li><strong>Don't swim in or drink from the Nile.</strong> Freshwater parasites are a risk; the ship pool is fine.</li>
-<li><strong>Traffic.</strong> Cairo drivers rarely stop for pedestrians. Cross with locals, at their pace, or let the coach do the crossing.</li>
-<li><strong>Photography.</strong> Never photograph police, soldiers, checkpoints, bridges or government buildings. Flash is banned in tombs, and some sites charge extra for cameras or ban tripods.</li>
-<li><strong>Touch nothing.</strong> Oils from hands damage 3,000-year-old paint; guards may "invite" you to touch for a tip.</li>
-<li><strong>Uneven ground.</strong> Steep tomb ramps, loose sand and worn stone steps cause most tourist injuries. Watch your feet, not your phone.</li>
-<li><strong>Women travelers.</strong> Unwanted comments are common; staying with the group and dressing modestly reduces them.</li>
-<li><strong>Schedule changes.</strong> Domestic flights are often rescheduled at short notice. Trust the Tour Manager's latest plan over any printed timetable.</li>
-</ul>
-<h2 id="daily-briefings">Daily briefings</h2>
-<p>One entry per day: what you see, why it matters, when it is crowded, what to look for, and what to watch out for. Each entry links to photo galleries of the sites.</p>
-<figure><img alt="Route map: flights, Nile cruise and the coach to Abu Simbel" src="images/map-01.png" /></figure>
-<p><strong>Restrooms in general.</strong> Your best restrooms are always the ones you leave behind: the hotel, the ship, the coach stop the Tour Manager picks and the restaurant at lunch. At sites, toilets are usually only at the visitor center or entrance, not out among the monuments. Most have an attendant who hands out a few sheets of paper and expects 5–10 LE, sometimes 20 LE at busy sites. Carry a "restroom kit" every day: tissues or a travel roll, hand sanitizer and a pocket of 5, 10 and 20 LE notes. Expect some squat toilets and wet floors outside hotels, and many toilets have a bidet spray instead of paper. Go whenever you get the chance, because the next one may be an hour or more away.</p>
-<h3 id="tue-14-sep-arrival-in-cairo">Tue 14 Sep — Arrival in Cairo</h3>
-<figure><img alt="Map: Cairo airport to the hotel in Zamalek" src="images/map-02.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Zamalek">Cairo and Zamalek</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Gezira_Palace">Gezira Palace</a></p>
-<p><strong>Plan.</strong> Land at Cairo International at 5:20 PM after an overnight flight and a morning in London. Buy the visa at the bank counters before immigration if you did not get an e-visa, change some money, then meet the Gate 1 transfer for the 45–75 minute drive to the Cairo Marriott in Zamalek. Eat light and sleep.</p>
-<p><strong>Context.</strong> Cairo is the largest city in Africa and the Arab world, with over 20 million people in the metro area. Your hotel sits on Gezira, a leafy island in the Nile whose northern half is the embassy-and-villa district of Zamalek.</p>
-<p><strong>Little-known fact.</strong> The heart of the Cairo Marriott is a real palace: the Gezira Palace, built by Khedive Ismail in 1869 to host Empress Eugénie of France for the opening of the Suez Canal. Walk through the original salons off the lobby.</p>
-<p><strong>Watch out for.</strong> Airport touts offering "help" with visas or bags — use only the bank counters and your Gate 1 representative.</p>
-<p><strong>Restrooms.</strong> The airport restrooms past immigration and near baggage claim are clean and free; use them before the 45–75 minute drive into the city. The hotel lobby restrooms are excellent.</p>
-<h3 id="wed-15-sep-free-day-in-cairo">Wed 15 Sep — Free day in Cairo</h3>
-<figure><img alt="Map: free-day options near the hotel" src="images/map-03.png" /></figure>
-<p><strong>Plan.</strong> Rest from jet lag. The group gathers around 6 PM for the Tour Manager's orientation and welcome dinner. If you have energy in the morning, choose one gentle outing rather than several.</p>
-<p><strong>Good options, all short rides from Zamalek:</strong></p>
-<ul>
-<li><strong>Cairo Tower</strong> (187 m, 1961), a short walk from the hotel: the best city-wide view, and on a clear day the pyramids.</li>
-<li><strong>Egyptian Museum, Tahrir Square</strong> (1902): the original museum still holds thousands of objects even after Tutankhamun's treasures moved to the Grand Egyptian Museum.</li>
-<li><strong>Coptic Cairo:</strong> the Hanging Church and the Ben Ezra Synagogue, built over a Roman fortress, where tradition says the Holy Family sheltered.</li>
-<li><strong>A sunset felucca</strong> from the Corniche: one hour on a traditional sailboat, price agreed up front.</li>
-</ul>
-<p><strong>Watch out for.</strong> Doing too much on day one. Your body clock is 8 hours behind; the 6 PM meeting matters most.</p>
-<p><strong>Restrooms.</strong> Use the hotel before you head out. The Egyptian Museum has restrooms near the entrance and gift shop; Cairo Tower has small ones at the base. In Coptic Cairo, facilities are few and basic, so plan around the hotel or a café where you buy a drink.</p>
-<h3 id="thu-16-sep-pyramids-of-giza-the-sphinx-and-the-citadel">Thu 16 Sep — Pyramids of Giza, the Sphinx, and the Citadel</h3>
-<figure><img alt="Map: Giza Plateau and the Citadel" src="images/map-04.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Giza_pyramid_complex">Giza pyramid complex</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza">Great Sphinx</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Cairo_Citadel">Cairo Citadel</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali">Mosque of Muhammad Ali</a></p>
-<p><strong>Plan.</strong> Early coach to the Giza Plateau: the three great pyramids, the panoramic viewpoint and the Sphinx with Khafre's Valley Temple. Then a carpet-school stop. In the afternoon, your booked optional: Saladin's Citadel and the Mosque of Muhammad Ali, with lunch.</p>
-<p><strong>History.</strong> The pyramids were built in the 4th Dynasty, about 2600–2500 BC. Khufu's Great Pyramid rose about 146 m (481 ft) and was the tallest human-made structure on earth for roughly 3,800 years. It took some 2.3 million limestone and granite blocks. Excavations of the workers' town south of the plateau show it was built by organized, fed and housed labor crews, not slaves. Khafre's pyramid looks taller only because it stands on higher ground; Menkaure's is the smallest.</p>
-<p><strong>What to look for.</strong></p>
-<ul>
-<li>The cap of original white casing stone still clinging to the top of Khafre's pyramid. All three were once sheathed in polished white limestone that shone in the sun.</li>
-<li>Quarry marks and old graffiti on the lower blocks of the Great Pyramid.</li>
-<li>The panoramic viewpoint on the desert side — the classic photo of all nine pyramids, including the small queens' pyramids.</li>
-<li>In the Valley Temple, huge red granite blocks fitted without mortar.</li>
-</ul>
-<p><strong>The Sphinx.</strong> Carved straight out of the bedrock, it is about 73 m long and 20 m high and most likely bears Khafre's face. The missing nose was not shot off by Napoleon's soldiers; drawings made before he arrived already show it gone, and a 15th-century historian blamed a Sufi zealot in 1378.</p>
-<p><strong>Little-known fact.</strong> The Sphinx faces due east. At the equinoxes the sun sets behind the shoulder of Khafre's pyramid as seen from the Sphinx — and the autumn equinox falls on 22–23 September, the last days of your trip.</p>
-<p><strong>Inside the Great Pyramid?</strong> It is an extra ticket (about 1,500 LE, roughly $30). The ascending passage is about 1 m high for a stretch, then the soaring Grand Gallery leads to the King's Chamber, empty except for a granite sarcophagus. It is hot, humid and steep. Skip it with bad knees, a bad back or any claustrophobia.</p>
-<p><strong>Crowds.</strong> Busiest between 9 and 11 AM when cruise and day-trip coaches arrive; September heat thins the numbers. The Sphinx viewing terrace is the most congested spot.</p>
-<p><strong>The Citadel.</strong> Saladin began the fortress in 1176 to defend Cairo against the Crusaders; it was Egypt's seat of government for nearly 700 years. Its skyline is the Ottoman-style Mosque of Muhammad Ali (1830–1848), nicknamed the Alabaster Mosque. In 1811 Muhammad Ali invited the Mamluk beys here for a feast and had them massacred in the narrow lane below the gate.</p>
-<p><strong>Little-known fact.</strong> The ornate clock tower in the mosque courtyard was a gift from King Louis-Philippe of France in 1845, in return for the Luxor obelisk that now stands in Paris's Place de la Concorde. The clock is said never to have kept proper time — Egyptians still joke about who got the better deal.</p>
-<p><strong>Dangers and annoyances.</strong> This is the most intense hustle zone in Egypt: camel and horse handlers, "free" photos, fake ticket checkers and souvenir sellers. Stay near your guide, agree any price before touching an animal, and keep moving. There is almost no shade on the plateau. At the mosque, remove shoes and cover shoulders and knees.</p>
-<p><strong>Restrooms.</strong> The best on the Giza Plateau are in the new visitor center at the entrance; use them before you start, since the plateau itself has only a few basic blocks and long walks between them. There are also facilities near the Sphinx and Valley Temple exit. The carpet school and the lunch restaurant are good, clean stops. At the Citadel, restrooms are near the Mosque of Muhammad Ali courtyard, with attendants.</p>
-<h3 id="fri-17-sep-fly-to-aswan-philae-temple-and-the-high-dam">Fri 17 Sep — Fly to Aswan: Philae Temple and the High Dam</h3>
-<figure><img alt="Map: Aswan, Philae and the High Dam" src="images/map-05.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Philae">Philae</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Aswan_Dam">Aswan High Dam</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Aswan">Aswan</a></p>
-<p><strong>Plan.</strong> A pre-dawn start for the roughly 75-minute flight south. In Aswan, a stop at the High Dam (on most Gate 1 versions), then a motorboat to Philae Temple, lunch at a local restaurant and a perfume-shop visit. Free afternoon; overnight at the Tolip Aswan.</p>
-<p><strong>Context.</strong> Aswan was ancient Swenet (Greek Syene), Egypt's southern frontier with Nubia and the source of the pink granite used for obelisks and colossal statues across the country. The Nile here is at its most beautiful: black granite boulders, green islands and golden desert on the west bank.</p>
-<p><strong>Philae.</strong> The Temple of Isis was built mostly by the Ptolemies and Romans between about 380 BC and AD 150, so the gods wear Egyptian dress while pharaohs carry Greek names. It was the last stronghold of the old religion: the last known hieroglyphic inscription anywhere was carved here on 24 August AD 394, and the temple only closed around AD 535.</p>
-<p><strong>Little-known fact.</strong> You are not on the original island. After the first Aswan dam left Philae half underwater for most of each year, UNESCO cut the whole complex into about 40,000 blocks between 1972 and 1980 and rebuilt it on nearby Agilkia Island, landscaped to match.</p>
-<p><strong>What to look for at Philae.</strong></p>
-<ul>
-<li>Early Christian crosses carved into the walls and the deliberately chipped faces of the gods, from when the temple became a church.</li>
-<li>French graffiti left by Napoleon's expedition in 1799, dated by the Revolutionary calendar, inside the main temple gateway.</li>
-<li>Trajan's Kiosk on the water's edge, the photo everyone takes from the boat on the way out.</li>
-</ul>
-<p><strong>The High Dam.</strong> Finished in 1970 with Soviet help, it is about 3.6 km long and 111 m high. It ended the annual flood, doubled Egypt's farmland water supply and generates hydroelectric power, but it also created Lake Nasser, about 500 km long, displacing around 100,000 Nubians and forcing the rescue of Abu Simbel and Philae. The stop is short, sunny and windy — hold onto your hat.</p>
-<p><strong>Little-known fact.</strong> Around 240 BC the Greek scholar Eratosthenes heard that at noon on the summer solstice the sun shone straight down a well at Syene. Comparing that with shadows in Alexandria, he calculated the circumference of the earth to within a few percent.</p>
-<p><strong>Crowds.</strong> Philae is moderate in September; the boat landing queues are the main delay.</p>
-<p><strong>Watch out for.</strong> Boarding and leaving the small motorboats: hand your bags across first and take the boatman's hand. Boat operators and children sell trinkets at the landing. In your free afternoon, avoid the 1–4 PM heat.</p>
-<p><strong>If you have energy.</strong> Tea on the terrace of the Old Cataract Hotel at sunset, where Agatha Christie stayed and set part of <em>Death on the Nile</em> (minimum spend applies; smart-casual dress).</p>
-<p><strong>Restrooms.</strong> Use the hotel or Cairo airport before the flight; the flight is short with no service worth waiting for. At Philae, the boat landing on the mainland has restrooms; use them before you board, because the island's facilities near the café are small and busy. The High Dam stop has only basic toilets. Lunch is the best stop of the day.</p>
-<h3 id="sat-18-sep-abu-simbel-and-boarding-the-ms-esplanade">Sat 18 Sep — Abu Simbel and boarding the MS Esplanade</h3>
-<figure><img alt="Map: the desert road from Aswan to Abu Simbel" src="images/map-06.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Abu_Simbel">Abu Simbel temples</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Nefertari">Nefertari</a></p>
-<p><strong>Plan.</strong> Confirm with Gate 1 whether Abu Simbel is included on your departure; on Gate 1's Esplanade program it is a day trip by early-morning coach, about 3.5 hours each way across the desert, returning to board the ship in the late afternoon. The ship stays docked in Aswan overnight.</p>
-<p><strong>History.</strong> Ramses II carved the two temples into a sandstone cliff around 1264–1244 BC, at the edge of Nubia, as a statement of power to anyone coming up the Nile. The Great Temple is fronted by four seated colossi of the king, each about 20 m tall. The Small Temple honors the goddess Hathor and his queen, Nefertari.</p>
-<p><strong>What to look for.</strong></p>
-<ul>
-<li>The second colossus from the left: its upper body fell in an earthquake soon after construction, and the head still lies at its feet.</li>
-<li>At the Small Temple, Nefertari's statues stand the same height as the king's — a rare honor for a queen.</li>
-<li>Inside the Great Temple, the Battle of Kadesh reliefs: Ramses charging the Hittites in his chariot, plus a camp scene with soldiers being punished and horses being fed.</li>
-<li>The innermost sanctuary with four seated gods. Twice a year, around 22 February and 22 October, the rising sun reaches 60 m into the temple and lights three of them; Ptah, god of the underworld, stays in shadow.</li>
-</ul>
-<p><strong>Little-known fact.</strong> When Lake Nasser threatened to drown the temples, an international team between 1964 and 1968 sawed them into more than 1,000 blocks of up to 30 tons and rebuilt them 65 m higher and about 200 m back, inside an artificial hill of concrete domes. You can see the joint lines if you look closely at the faces.</p>
-<p><strong>Crowds.</strong> Every coach from Aswan arrives within the same hour, usually around 8 AM, so the first 30 minutes are crowded. Groups thin out by mid-morning — when the heat becomes brutal. Linger inside the Great Temple once the first wave leaves.</p>
-<p><strong>Watch out for.</strong> A 4 AM wake-up and a box breakfast. Seven hours on the coach, with limited rest stops: use the restroom whenever offered and carry tissues and small notes for attendants. Bring a light layer for the cold coach air-conditioning and a full water bottle for the heat outside.</p>
-<p><strong>Back on the ship.</strong> Settle in, find the sundeck, and consider the optional felucca ride at sunset around Elephantine Island and Kitchener's Island. It is the quietest, most beautiful hour of the trip.</p>
-<p><strong>If Abu Simbel is optional and you skip it.</strong> Spend the morning on a felucca, visit the Nubian Museum (excellent and uncrowded) or the Unfinished Obelisk, which would have been the largest ever raised — about 42 m — had it not cracked in the quarry.</p>
-<p><strong>Restrooms.</strong> This is the hardest day: about 3.5 hours each way across the desert, usually with one rest stop at a roadside café. Use the hotel restroom before the 4 AM departure even if you don't feel the need, and drink steadily rather than all at once. Abu Simbel has restrooms at the visitor center by the entrance, but none near the temples; go on the way in, not on the way out when everyone else does. Back on the ship, your cabin is a short walk away.</p>
-<h3 id="sun-19-sep-kom-ombo-and-edfu-sailing-north">Sun 19 Sep — Kom Ombo and Edfu, sailing north</h3>
-<figure><img alt="Map: sailing past Kom Ombo, Edfu and the Esna lock" src="images/map-07.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo">Temple of Kom Ombo</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Temple_of_Edfu">Temple of Edfu</a></p>
-<p><strong>Plan.</strong> The ship sails at dawn to Kom Ombo for a morning visit, then on to Edfu for the Temple of Horus in the early afternoon. Dinner on board as the ship continues toward Luxor, passing through the Esna lock.</p>
-<p><strong>Kom Ombo.</strong> A rare double temple, built by the Ptolemies between about 180 and 47 BC. Everything is doubled down a central line: two gateways, two halls, two sanctuaries — the left half for Haroeris (Horus the Elder), the right for Sobek, the crocodile god. It sits on a bend where crocodiles once basked on the sandbanks.</p>
-<p><strong>What to look for at Kom Ombo.</strong></p>
-<ul>
-<li>On the back wall of the outer corridor, a relief of what look like medical or surgical instruments — scalpels, forceps, bone saws — though scholars debate whether they are ritual tools.</li>
-<li>A carved calendar listing festival days and offerings.</li>
-<li>The well-shaped Nilometer, used to measure the river and set the year's taxes.</li>
-<li>The small Crocodile Museum by the exit, with dozens of mummified crocodiles and even crocodile eggs.</li>
-</ul>
-<p><strong>Edfu.</strong> The Temple of Horus, built between 237 and 57 BC, is the best-preserved temple in Egypt: roof, walls, pylon and sanctuary almost complete. Its 36 m gateway is the second largest in the country. Desert sand and village houses buried it up to the ceilings until Auguste Mariette cleared it in the 1860s, which is why it survived so well.</p>
-<p><strong>What to look for at Edfu.</strong></p>
-<ul>
-<li>The two granite falcons of Horus guarding the entrance — the classic photo.</li>
-<li>Along the inner enclosure wall, the story of Horus battling Seth, shown as a small hippopotamus being speared: a sacred drama once acted out at festivals.</li>
-<li>The dark, original sanctuary with a polished black granite shrine from 350 BC, older than the temple around it.</li>
-<li>Soot-blackened ceilings in the hypostyle halls from centuries of people living inside.</li>
-</ul>
-<p><strong>Little-known fact.</strong> At the Esna lock the river drops several meters, and ships queue for hours. Vendors row alongside in small boats and throw tablecloths and galabeyas, wrapped in plastic bags, up onto the sundeck, then haggle by shouting. If you don't want something, throw it back — the show is free.</p>
-<p><strong>Crowds.</strong> Heavy. Most Aswan–Luxor ships keep the same schedule, so every boat arrives at Kom Ombo and Edfu within the same hour. Let the first rush pass the gateway and work against the flow.</p>
-<p><strong>Watch out for.</strong> At Edfu you usually reach the temple by horse-drawn carriage (caleche). Gate 1 arranges it, but drivers ask for tips and may suggest "extra" stops; a 20–50 LE tip is enough. If a horse looks lame or abused, say so to the Tour Manager. Midday heat at Edfu is serious — drink before you leave the ship.</p>
-<p><strong>Restrooms.</strong> The easiest day: the ship docks close to both temples, so use your cabin right before going ashore. Kom Ombo has restrooms near the entrance and Crocodile Museum. At Edfu, facilities are at the visitor center by the entrance; the caleche ride makes a return trip to the ship impractical, so go before you leave.</p>
-<h3 id="mon-20-sep-luxor-west-bank-and-luxor-temple">Mon 20 Sep — Luxor West Bank and Luxor Temple</h3>
-<figure><img alt="Map: Luxor West Bank and Luxor Temple" src="images/map-08.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Valley_of_the_Kings">Valley of the Kings</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut">Temple of Hatshepsut</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Colossi_of_Memnon">Colossi of Memnon</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Luxor_Temple">Luxor Temple</a></p>
-<p><strong>Plan.</strong> Your booked optional, an early-morning West Bank excursion of about 6 hours: the Valley of the Kings, Queen Hatshepsut's temple and the Colossi of Memnon. Lunch on board, a rest, then Luxor Temple in the late afternoon. The ship stays docked in Luxor overnight.</p>
-<p><strong>Context.</strong> Luxor is ancient Thebes, Egypt's religious capital at the height of its power, about 1550–1070 BC. The living worshipped on the east bank, where the sun rises; the dead were buried on the west bank, where it sets.</p>
-<p><strong>Valley of the Kings.</strong> Over about 500 years, more than 60 tombs were cut into this dry valley under a natural pyramid-shaped peak, el-Qurn. The standard ticket covers three tombs from a rotating list of those open; three famous tombs need extra tickets bought at the visitor center (<a target="_blank" rel="noopener" href="https://www.earthtrekkers.com/how-to-visit-valley-of-the-kings-luxor-egypt">Earth Trekkers</a>):</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Extra tomb</th>
-<th>Extra cost</th>
-<th>Worth it?</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ramses V and VI (KV9)</td>
-<td>220 LE (~$4–5)</td>
-<td>The best value: a vast painted ceiling of the sky goddess Nut</td>
-</tr>
-<tr>
-<td>Tutankhamun (KV62)</td>
-<td>700 LE (~$14)</td>
-<td>Small and plain, but his mummy still lies inside</td>
-</tr>
-<tr>
-<td>Seti I (KV17)</td>
-<td>2,000 LE (~$40)</td>
-<td>The longest and finest tomb in the valley; for enthusiasts</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Little-known fact.</strong> Howard Carter found Tutankhamun's tomb on 4 November 1922 only because earlier workmen's huts had been built over its entrance, hiding it from robbers for over 3,000 years. Tutankhamun was a minor king; his tomb is famous because it is the only one found almost intact.</p>
-<p><strong>Hatshepsut's temple (Deir el-Bahari).</strong> Egypt's most powerful female pharaoh ruled about 1479–1458 BC, often portrayed with a king's false beard. Her terraced temple, built against sheer cliffs, looks startlingly modern. Look for the reliefs of her trading expedition to the land of Punt: incense trees in baskets, giraffes, and the famously plump Queen of Punt. After her death, her stepson Thutmose III had many of her images hacked out — you can still see the chiseled blanks.</p>
-<p><strong>Colossi of Memnon.</strong> Two 18 m statues of Amenhotep III, all that remains above ground of his once-giant temple. After an earthquake in 27 BC cracked the northern statue, it began to "sing" at dawn, probably from dew evaporating in the warming stone. Roman tourists, including Emperor Hadrian in AD 130, came to hear it and carved their names on its legs. A Roman repair around AD 199 silenced it forever.</p>
-<p><strong>Luxor Temple.</strong> Built mostly by Amenhotep III and Ramses II, it was the setting for the annual Opet festival, when the god Amun's statue traveled here from Karnak. It is open into the evening and lit after dark.</p>
-<p><strong>What to look for at Luxor Temple.</strong></p>
-<ul>
-<li>The single obelisk at the gate. Its twin is the one in Paris that "bought" the Citadel clock you saw on Thursday.</li>
-<li>The Mosque of Abu Haggag, built inside the temple courtyard in the 13th century while the temple was still buried. Its old door is now high up the wall, showing the former ground level.</li>
-<li>A chamber where the Romans plastered over pharaonic reliefs and painted their own frescoes, recently restored.</li>
-<li>The Avenue of Sphinxes running 2.7 km north to Karnak, fully reopened in 2021.</li>
-</ul>
-<p><strong>Crowds.</strong> The Valley of the Kings opens at 6 AM and fills by 8–9 AM; the deep tombs become airless by mid-morning, so the early start is worth it. Hatshepsut's temple has almost no shade. Luxor Temple is most pleasant at dusk.</p>
-<p><strong>Watch out for.</strong> Steep ramps and stairs in the tombs. No flash photography, and guards inside tombs who offer to let you photograph a closed area or touch something for a tip — decline. Hawkers at the Valley exit and the Colossi are persistent. Small electric trams link the Valley's visitor center and the tombs for a small fee; take them.</p>
-<p><strong>Restrooms.</strong> At the Valley of the Kings, the reliable restrooms are at the visitor center where you buy extra tickets and board the tram; there are none inside the tombs and few in the valley itself. Hatshepsut's temple has facilities near the parking area and entrance, a long, shadeless walk from the temple. The Colossi of Memnon have little or nothing. Back at the ship for lunch is your reset. Luxor Temple has restrooms near the entrance.</p>
-<h3 id="tue-21-sep-karnak-temple-then-fly-to-cairo">Tue 21 Sep — Karnak Temple, then fly to Cairo</h3>
-<figure><img alt="Map: Karnak Temple, Luxor" src="images/map-09.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Karnak">Karnak Temple Complex</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Great_Hypostyle_Hall_of_Karnak">Great Hypostyle Hall</a></p>
-<p><strong>Plan.</strong> Disembark after breakfast and tour Karnak, followed by a papyrus-making demonstration. Afternoon flight to Cairo and check-in at the JW Marriott.</p>
-<p><strong>History.</strong> Karnak is the largest religious complex ever built: about 2,000 years of pharaohs, from around 2000 BC to the Ptolemies, each adding gateways, halls and obelisks to honor Amun-Ra. At its peak, the temple owned vast estates and employed tens of thousands of people.</p>
-<p><strong>What to look for.</strong></p>
-<ul>
-<li>The Great Hypostyle Hall: 134 columns in 16 rows, the central 12 about 21 m tall and so wide that six people with outstretched arms barely circle one. Look up for traces of the original paint on the capitals and the stone window grilles high above.</li>
-<li>Hatshepsut's standing obelisk, about 29.5 m of single pink Aswan granite — the tallest ancient obelisk still standing in Egypt.</li>
-<li>The unfinished first pylon. A mud-brick ramp left behind it shows how builders raised blocks to the top.</li>
-<li>The giant granite scarab beside the Sacred Lake. Locals say walking around it seven times brings luck (or a spouse).</li>
-<li>On the outside of the hall's north wall, Seti I's battle reliefs, carved deep so they would last.</li>
-</ul>
-<p><strong>Little-known fact.</strong> The ram-headed sphinxes at the entrance represent Amun. The 2.7 km Avenue of Sphinxes you saw at Luxor Temple once linked the two temples, lined with more than a thousand sphinxes.</p>
-<p><strong>Crowds.</strong> Busy from 9 to 11 AM as ships disembark; the hypostyle hall is the bottleneck. Side courts and the open-air museum are usually quiet.</p>
-<p><strong>Watch out for.</strong> Very uneven ground and fallen blocks. The papyrus shop has fixed but high prices; genuine papyrus is fibrous and doesn't crack when gently rolled. Domestic flights can be rescheduled at short notice; keep valuables and medicines in your carry-on.</p>
-<p><strong>Restrooms.</strong> Use your cabin one last time before disembarking. Karnak's restrooms are at the visitor center by the main entrance; the complex is huge, so don't wait until you are deep inside. The papyrus shop and Luxor airport both have decent facilities.</p>
-<h3 id="wed-22-sep-the-grand-egyptian-museum-and-khan-el-khalili">Wed 22 Sep — The Grand Egyptian Museum and Khan el-Khalili</h3>
-<figure><img alt="Map: the Grand Egyptian Museum, Khan el-Khalili and the JW Marriott" src="images/map-10.png" /></figure>
-<p><strong>Photos:</strong> <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Grand_Egyptian_Museum">Grand Egyptian Museum</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Khufu_ship">Khufu ship</a> · <a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Khan_el-Khalili">Khan el-Khalili</a></p>
-<p><strong>Plan.</strong> A free day, or Gate 1's optional Grand Egyptian Museum and Khan el-Khalili tour with lunch (about 8.5 hours). Not yet booked on your reservation — book it before departure. Farewell dinner with the Tour Manager in the evening.</p>
-<p><strong>Why it is the highlight.</strong> The Grand Egyptian Museum (GEM) beside the Giza pyramids fully opened on 4 November 2025, and it is now the world's largest museum devoted to a single civilization (<a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/points-of-interest/grand-egyptian-museum/1664029">Lonely Planet</a>). It welcomed about 5.2 million visitors in its first year (<a target="_blank" rel="noopener" href="https://egyptianstreets.com/2026/11/16/grand-egyptian-museum-attracts-5-2-million-visitors-in-its-first-year/">Egyptian Streets</a>).</p>
-<p><strong>What to look for.</strong></p>
-<ul>
-<li>The 83-ton, 11 m granite statue of Ramses II in the atrium. It stood in a Cairo traffic square for half a century before moving here.</li>
-<li>The Grand Staircase, six stories lined with colossal statues, ending at a window framing the pyramids.</li>
-<li>The Tutankhamun galleries: for the first time, his entire tomb collection of more than 5,000 objects is shown together — the gold mask, the nested shrines, chariots, beds, sandals and even his underwear.</li>
-<li>Khufu's ship: a 4,500-year-old cedar boat, about 43 m long, found sealed in a pit beside the Great Pyramid in 1954 and reassembled from about 1,200 pieces.</li>
-</ul>
-<p><strong>Crowds.</strong> Very heavy. Tickets are timed and sold online only. The first two hours after opening are the quietest; by 11 AM tour groups fill the Tutankhamun galleries. Go to Tutankhamun first if the guide allows.</p>
-<p><strong>Khan el-Khalili.</strong> Cairo's great bazaar dates to 1382 and still trades in brass lamps, spices, perfume bottles, silver and textiles. Stop at El Fishawy, a mirror-lined café open around the clock since the 18th century and a favorite of Nobel laureate Naguib Mahfouz, for mint tea.</p>
-<p><strong>Little-known fact.</strong> Tonight or tomorrow is the autumn equinox. From the Sphinx, the sun now sets right behind the shoulder of Khafre's pyramid.</p>
-<p><strong>Watch out for.</strong> Pickpockets and "guides" in the bazaar who steer you to a cousin's shop. Bargain hard and enjoy it. Pack tonight: tomorrow's pickup is before dawn.</p>
-<p><strong>Restrooms.</strong> The Grand Egyptian Museum has the best public restrooms of the trip: modern, plentiful and free, on several levels. Khan el-Khalili is the opposite; restrooms are scarce and basic. Use the lunch restaurant before you go in, or buy a drink at one of the larger cafés on the square and use theirs.</p>
-<h3 id="thu-23-sep-home">Thu 23 Sep — Home</h3>
-<figure><img alt="Map: flights Cairo to London to Dallas/Fort Worth" src="images/map-11.png" /></figure>
-<p><strong>Plan.</strong> Hotel pickup around 4:30 AM (confirm the exact time with Gate 1) for the 7:40 AM British Airways flight to London, a 3 h 20 m connection, and the 2:25 PM American flight to Dallas/Fort Worth, landing at 6:30 PM the same day.</p>
-<p><strong>Watch out for.</strong> Cairo airport has a security screening at the terminal door as well as at the gate; allow three hours. Spend or change leftover pounds before security. Antiquities, even small fragments, cannot leave Egypt; keep receipts for any souvenir that looks old.</p>
-<p><strong>Restrooms.</strong> Cairo airport's departure area and Heathrow's terminals are clean. On the long flight home, you're back to familiar ground.</p>
-<h2 id="sources">Sources</h2>
-<p>Bookings: Gate 1 and American Airlines booking details, 2 December 2026. Tour structure and inclusions: <a target="_blank" rel="noopener" href="https://www.gate1travel.com/tour/egypt-tours-10deg3dcesp27.aspx">Gate 1, 10-day Esplanade program</a> and <a target="_blank" rel="noopener" href="https://www.gate1travel.com/tour/egypt-tours-12deg6dc26.aspx">Gate 1, Classic program details</a>. Security: <a target="_blank" rel="noopener" href="https://osac.gov/Content/Report/f9535564-b44b-40f6-971b-1c31033d9a55">OSAC Egypt report, May 2026</a>. Visa: <a target="_blank" rel="noopener" href="https://blog.wego.com/egypt-evisa/">Wego</a>. UK transit: <a target="_blank" rel="noopener" href="https://www.visaverge.com/travel/us-citizens-transiting-heathrow-wont-need-eta-for-connecting-flights/">VisaVerge</a>. Exchange rate: <a target="_blank" rel="noopener" href="https://wise.com/au/currency-converter/usd-to-egp-rate">Wise</a>. Tipping: <a target="_blank" rel="noopener" href="https://pureniletours.com/tipping-in-egypt/">Pure Nile Tours</a>. Scams: <a target="_blank" rel="noopener" href="https://www.inyourpocket.com/egypt/articles/common-egypt-travel-scams-and-how-to-avoid-them">In Your Pocket</a>. Valley of the Kings tickets: <a target="_blank" rel="noopener" href="https://www.earthtrekkers.com/how-to-visit-valley-of-the-kings-luxor-egypt">Earth Trekkers</a>. Grand Egyptian Museum: <a target="_blank" rel="noopener" href="https://www.lonelyplanet.com/points-of-interest/grand-egyptian-museum/1664029">Lonely Planet</a>, <a target="_blank" rel="noopener" href="https://www.egypttoday.com/Article/4/150275/Grand-Egyptian-Museum-Announces-New-Ticket-Prices-Starting-November-1">Egypt Today</a>. Site history is general reference knowledge; check prices and opening details again shortly before travel.</p>
-<h2 id="appendix-step-enrollment-details">Appendix: STEP enrollment details</h2>
-<p>Enter one trip in STEP (<a target="_blank" rel="noopener" href="https://step.state.gov">step.state.gov</a>): destination <strong>Egypt</strong>, arriving <strong>09/14/2027</strong> and departing <strong>09/23/2027</strong>, with the four places to stay below. Both London stops are same-day airside connections, so the UK does not need its own entry. Enroll each traveler, and update STEP if Gate 1's final documents change any hotel.</p>
-<p>Addresses are written in plain characters (no "&amp;", accents or Arabic) so they enter cleanly in STEP's U.S.-style fields. Leave any field blank that STEP does not require.</p>
-<h3 id="trip-schedule">Trip schedule</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Dates</th>
-<th>Nights</th>
-<th>Where</th>
-<th>Stay</th>
-<th>Getting there</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Mon 13 Sep</td>
-<td>0</td>
-<td>In transit</td>
-<td>Overnight flight, Dallas/Fort Worth to London</td>
-<td>AA 50 departs DFW 3:05 PM</td>
-</tr>
-<tr>
-<td>Tue 14 – Fri 17 Sep</td>
-<td>3</td>
-<td>Cairo</td>
-<td>Cairo Marriott Hotel and Omar Khayyam Casino</td>
-<td>AA 7024 (BA) lands Cairo 5:20 PM, 14 Sep</td>
-</tr>
-<tr>
-<td>Fri 17 – Sat 18 Sep</td>
-<td>1</td>
-<td>Aswan</td>
-<td>Tolip Aswan Hotel</td>
-<td>Gate 1 flight, Cairo to Aswan</td>
-</tr>
-<tr>
-<td>Sat 18 – Tue 21 Sep</td>
-<td>3</td>
-<td>Nile River, Aswan to Luxor</td>
-<td>MS Esplanade (Nile cruise)</td>
-<td>Board in Aswan; leave the ship in Luxor on 21 Sep</td>
-</tr>
-<tr>
-<td>Tue 21 – Thu 23 Sep</td>
-<td>2</td>
-<td>Cairo</td>
-<td>JW Marriott Hotel Cairo</td>
-<td>Gate 1 flight, Luxor to Cairo</td>
-</tr>
-<tr>
-<td>Thu 23 Sep</td>
-<td>0</td>
-<td>Departure</td>
-<td>—</td>
-<td>Leave Cairo 7:40 AM; land Dallas/Fort Worth 6:30 PM</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="stay-1-cairo-marriott-1417-sep">Stay 1: Cairo Marriott, 14–17 Sep</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>STEP field</th>
-<th>Enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Arrival date</td>
-<td>09/14/2027</td>
-</tr>
-<tr>
-<td>Departure date</td>
-<td>09/17/2027</td>
-</tr>
-<tr>
-<td>Hotel name</td>
-<td>Cairo Marriott Hotel and Omar Khayyam Casino</td>
-</tr>
-<tr>
-<td>Address line 1</td>
-<td>16 Saray El Gezira Street</td>
-</tr>
-<tr>
-<td>Address line 2</td>
-<td>Zamalek</td>
-</tr>
-<tr>
-<td>City</td>
-<td>Cairo</td>
-</tr>
-<tr>
-<td>State / Province</td>
-<td>Cairo Governorate</td>
-</tr>
-<tr>
-<td>Postal code</td>
-<td>11211</td>
-</tr>
-<tr>
-<td>Country</td>
-<td>Egypt</td>
-</tr>
-<tr>
-<td>Phone</td>
-<td>+20 2 2728 3000</td>
-</tr>
-</tbody>
-</table></div>
-<p>Source: <a target="_blank" rel="noopener" href="https://www.marriott.com/en-us/hotels/caieg-cairo-marriott-hotel-and-omar-khayyam-casino/">Marriott</a>.</p>
-<h3 id="stay-2-tolip-aswan-hotel-1718-sep">Stay 2: Tolip Aswan Hotel, 17–18 Sep</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>STEP field</th>
-<th>Enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Arrival date</td>
-<td>09/17/2027</td>
-</tr>
-<tr>
-<td>Departure date</td>
-<td>09/18/2027</td>
-</tr>
-<tr>
-<td>Hotel name</td>
-<td>Tolip Aswan Hotel</td>
-</tr>
-<tr>
-<td>Address line 1</td>
-<td>Corniche El Nile</td>
-</tr>
-<tr>
-<td>Address line 2</td>
-<td>(leave blank)</td>
-</tr>
-<tr>
-<td>City</td>
-<td>Aswan</td>
-</tr>
-<tr>
-<td>State / Province</td>
-<td>Aswan Governorate</td>
-</tr>
-<tr>
-<td>Postal code</td>
-<td>81511</td>
-</tr>
-<tr>
-<td>Country</td>
-<td>Egypt</td>
-</tr>
-<tr>
-<td>Phone</td>
-<td>+20 97 232 8828</td>
-</tr>
-</tbody>
-</table></div>
-<p>Sources: <a target="_blank" rel="noopener" href="https://www.gate1travel.com/Supplier/EG-ASWHTA">Gate 1 hotel page</a>, <a target="_blank" rel="noopener" href="https://www.meetings-conventions.com/Meeting-Event-Venues/Aswan-Egypt/Convention-Hotel/Tolip-Hotel-Aswan-p61452688">Meetings &amp; Conventions</a>.</p>
-<h3 id="stay-3-ms-esplanade-nile-cruise-1821-sep">Stay 3: MS Esplanade Nile cruise, 18–21 Sep</h3>
-<p>A ship has no street address, so enter the ship's name with the operator's Cairo head office. If STEP offers a notes or comments field, add: "Nile cruise aboard MS Esplanade, Aswan to Luxor, 18–21 Sep 2027, with Gate 1 Travel."</p>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>STEP field</th>
-<th>Enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Arrival date</td>
-<td>09/18/2027</td>
-</tr>
-<tr>
-<td>Departure date</td>
-<td>09/21/2027</td>
-</tr>
-<tr>
-<td>Hotel name</td>
-<td>MS Esplanade Nile Cruise (Mayfair Cruises)</td>
-</tr>
-<tr>
-<td>Address line 1</td>
-<td>23 Nabil El Wakkad Street</td>
-</tr>
-<tr>
-<td>Address line 2</td>
-<td>Golf District, Heliopolis</td>
-</tr>
-<tr>
-<td>City</td>
-<td>Cairo</td>
-</tr>
-<tr>
-<td>State / Province</td>
-<td>Cairo Governorate</td>
-</tr>
-<tr>
-<td>Postal code</td>
-<td>(leave blank)</td>
-</tr>
-<tr>
-<td>Country</td>
-<td>Egypt</td>
-</tr>
-<tr>
-<td>Phone</td>
-<td>+20 2 2418 0021</td>
-</tr>
-</tbody>
-</table></div>
-<p>Sources: <a target="_blank" rel="noopener" href="https://cruisemapper.com/ships/MS-Esplanade-1665">CruiseMapper</a> (owner and operator), <a target="_blank" rel="noopener" href="https://www.luxorandaswan.com/fact-sheet/LQ-Esplanade.pdf">Mayfair fact sheet</a> (office phone). The ship's own onboard number, if Gate 1 gives one, is better for emergencies.</p>
-<h3 id="stay-4-jw-marriott-hotel-cairo-2123-sep">Stay 4: JW Marriott Hotel Cairo, 21–23 Sep</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>STEP field</th>
-<th>Enter</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Arrival date</td>
-<td>09/21/2027</td>
-</tr>
-<tr>
-<td>Departure date</td>
-<td>09/23/2027</td>
-</tr>
-<tr>
-<td>Hotel name</td>
-<td>JW Marriott Hotel Cairo</td>
-</tr>
-<tr>
-<td>Address line 1</td>
-<td>Ring Road, Mirage City</td>
-</tr>
-<tr>
-<td>Address line 2</td>
-<td>New Cairo</td>
-</tr>
-<tr>
-<td>City</td>
-<td>Cairo</td>
-</tr>
-<tr>
-<td>State / Province</td>
-<td>Cairo Governorate</td>
-</tr>
-<tr>
-<td>Postal code</td>
-<td>11757</td>
-</tr>
-<tr>
-<td>Country</td>
-<td>Egypt</td>
-</tr>
-<tr>
-<td>Phone</td>
-<td>+20 2 2411 5588</td>
-</tr>
-</tbody>
-</table></div>
-<p>Source: <a target="_blank" rel="noopener" href="https://www.marriott.com/en-us/hotels/caijw-jw-marriott-hotel-cairo/overview/">Marriott</a>.</p>
-<h3 id="emergency-contacts-in-egypt">Emergency contacts in Egypt</h3>
-<div class="tw"><table>
-<thead>
-<tr>
-<th>Who</th>
-<th>Phone</th>
-<th>Notes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>U.S. Embassy Cairo, American Citizen Services</td>
-<td>+20 2 2797 3300</td>
-<td>5 Tawfik Diab Street, Garden City, Cairo; also after hours</td>
-</tr>
-<tr>
-<td>Tourist Police</td>
-<td>126</td>
-<td>From any Egyptian phone</td>
-</tr>
-<tr>
-<td>Police</td>
-<td>122</td>
-<td></td>
-</tr>
-<tr>
-<td>Ambulance</td>
-<td>123</td>
-<td></td>
-</tr>
-<tr>
-<td>Gate 1 Travel (U.S. office)</td>
-<td>+1 215 572 7676</td>
-<td>Gate 1's local emergency number comes with the final documents</td>
-</tr>
-</tbody>
-</table></div>
-<p>Sources: <a target="_blank" rel="noopener" href="https://www.osac.gov/Content/Report/2240fcf4-7813-416c-92e9-29be5157b4b4">OSAC security alert, March 2026</a>, <a target="_blank" rel="noopener" href="https://travel.state.gov/content/travel/en/resourcesold/csi/embassy-and-consulate-lists/egypt.html">State Department</a>. Gate 1's number is from your reservation.</p>
-</main>
 </div>
-<footer>Last updated 6 December 2026. Check prices, hours and Gate 1's final documents before travel.</footer>
-<a class="top" href="#" aria-label="Back to top">↑</a>
+<nav class="pager bottom" aria-label="Previous and next"><span></span><a class="next" href="heathrow.html" rel="next"><small>Next →</small>Connecting at London Heathrow</a></nav>
+</main>
+<footer>Page 1 of 21 · Last updated 6 December 2026. Check prices, hours and Gate 1's final documents before travel.</footer>
 <script>
 (function () {
-  // Tickable checklists, remembered in this browser only
-  var boxes = document.querySelectorAll('li.check input');
-  var saved = {};
-  try { saved = JSON.parse(localStorage.getItem('egypt27-checks') || '{}'); } catch (e) {}
+  var nav = document.querySelector('nav.menu'), btn = nav.querySelector('.toggle');
+  btn.addEventListener('click', function () {
+    var open = nav.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Tickable checklists, remembered in this browser only (one store per page)
+  var key = 'egypt27-checks-' + location.pathname.split('/').pop();
+  var boxes = document.querySelectorAll('li.check input'), saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key) || '{}'); } catch (e) {}
   boxes.forEach(function (b, i) {
     if (i in saved) b.checked = !!saved[i];
     b.parentNode.classList.toggle('done', b.checked);
     b.addEventListener('change', function () {
       saved[i] = b.checked;
       b.parentNode.classList.toggle('done', b.checked);
-      try { localStorage.setItem('egypt27-checks', JSON.stringify(saved)); } catch (e) {}
+      try { localStorage.setItem(key, JSON.stringify(saved)); } catch (e) {}
     });
   });
-  // Highlight the current section in the contents list
-  var links = document.querySelectorAll('nav.toc a');
-  var obs = new IntersectionObserver(function (es) {
-    es.forEach(function (e) {
-      if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id); });
-    });
-  }, { rootMargin: '0px 0px -75% 0px' });
-  document.querySelectorAll('main h2[id]').forEach(function (h) { obs.observe(h); });
+  // Left/right arrow keys move to the previous/next page
+  document.addEventListener('keydown', function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || /input|textarea/i.test(e.target.tagName)) return;
+    var a = e.key === 'ArrowLeft' ? document.querySelector('a[rel=prev]') :
+            e.key === 'ArrowRight' ? document.querySelector('a[rel=next]') : null;
+    if (a) location.href = a.href;
+  });
 })();
 </script>
 </body>
