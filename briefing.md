@@ -40,7 +40,7 @@ Check-in bags: two free per person, up to 70 lb (32 kg) each. Airline confirmati
 | Sun 19 Sep | Day 6 | Kom Ombo and Edfu temples; sail north | Ship |
 | Mon 20 Sep | Day 7 | Luxor West Bank (booked optional); Luxor Temple | Ship, Luxor |
 | Tue 21 Sep | Day 8 | Karnak Temple; fly to Cairo | Cairo |
-| Wed 22 Sep | Day 9 | Free day or optional Grand Egyptian Museum; farewell dinner | Cairo |
+| Wed 22 Sep | Day 9 | Grand Egyptian Museum (included); farewell dinner | Cairo |
 | Thu 23 Sep | Day 10 | Early transfer and flights home | — |
 
 The day plan follows Gate 1's published 10-day Esplanade program for 2027; your final Gate 1 documents set the actual order, so check it when they arrive.
@@ -49,7 +49,7 @@ The day plan follows Gate 1's published 10-day Esplanade program for 2027; your 
 
 - Final payment to Gate 1 due **16 June 2027**.
 - Booked optionals: Citadel half day with lunch, and Luxor West Bank.
-- Not booked: the Grand Egyptian Museum optional — strongly recommended; see 22 Sep.
+- Included in the tour: the Grand Egyptian Museum on 22 Sep (Day 9).
 - Travel protection plus Cancel For Any Reason (to 72 hours before departure) is on the reservation.
 - Gate 1 includes 18 meals (9 breakfasts, 4 lunches, 5 dinners), entrance fees for included sites, and tips for porters, wait staff and local guides on included sightseeing.
 
@@ -250,7 +250,7 @@ The real risks on this trip are heat, stomach trouble and being hustled for mone
 
 ### Before you go
 
-- **Open items on the booking.** The 14 Sep Cairo pre-night was "on request" at booking; confirm it. Ask Gate 1 whether Abu Simbel is included on 18 Sep or optional, and add the Grand Egyptian Museum optional for 22 Sep.
+- **Open items on the booking.** The 14 Sep Cairo pre-night was "on request" at booking; confirm it. Ask Gate 1 whether Abu Simbel is included on 18 Sep or optional.
 - **Final payment.** Due 16 June 2027.
 - **Visa.** Use only the official portal [visa2egypt.gov.eg](https://visa2egypt.gov.eg). Look-alike sites charge $50–100 more for the same visa.
 - **London connections.** Both Heathrow connections are on one ticket and stay airside, so a UK ETA is not currently required ([VisaVerge](https://www.visaverge.com/travel/us-citizens-transiting-heathrow-wont-need-eta-for-connecting-flights/)). A UK ETA (about £16, valid two years) is cheap insurance if a missed connection forces an overnight in London.
@@ -519,7 +519,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Photos:** [Grand Egyptian Museum](https://en.wikipedia.org/wiki/Grand_Egyptian_Museum) · [Khufu ship](https://en.wikipedia.org/wiki/Khufu_ship) · [Khan el-Khalili](https://en.wikipedia.org/wiki/Khan_el-Khalili)
 
-**Plan.** A free day, or Gate 1's optional Grand Egyptian Museum and Khan el-Khalili tour with lunch (about 8.5 hours). Not yet booked on your reservation — book it before departure. Farewell dinner with the Tour Manager in the evening.
+**Plan.** Day 9 of the tour: a guided visit to the Grand Egyptian Museum, included in your Gate 1 package. Whether Khan el-Khalili is part of the day or free time on your own is set by your final Gate 1 documents. Farewell dinner with the Tour Manager in the evening.
 
 **Why it is the highlight.** The Grand Egyptian Museum (GEM) beside the Giza pyramids fully opened on 4 November 2025, and it is now the world's largest museum devoted to a single civilization ([Lonely Planet](https://www.lonelyplanet.com/points-of-interest/grand-egyptian-museum/1664029)). It welcomed about 5.2 million visitors in its first year ([Egyptian Streets](https://egyptianstreets.com/2026/11/16/grand-egyptian-museum-attracts-5-2-million-visitors-in-its-first-year/)).
 
