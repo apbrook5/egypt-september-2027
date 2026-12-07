@@ -306,7 +306,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Cairo airport to the hotel in Zamalek](images/map-02.png)
 
-**Photos:** [Cairo and Zamalek](https://en.wikipedia.org/wiki/Zamalek) · [Gezira Palace](https://en.wikipedia.org/wiki/Gezira_Palace)
+**Photos:** [Cairo and Zamalek](https://en.wikipedia.org/wiki/Zamalek) · [Gezira Palace](https://en.wikipedia.org/wiki/Gezirah_Palace)
 
 **Plan.** Land at Cairo International at 5:20 PM after an overnight flight and a morning in London. Buy the visa at the bank counters before immigration if you did not get an e-visa, change some money, then meet the Gate 1 transfer for the 45–75 minute drive to the Cairo Marriott in Zamalek. Eat light and sleep.
 
