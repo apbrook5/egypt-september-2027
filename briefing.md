@@ -506,7 +506,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Karnak Temple, Luxor](images/map-09.png)
 
-**Photos:** [Karnak Temple Complex](https://en.wikipedia.org/wiki/Karnak) · [Great Hypostyle Hall](https://en.wikipedia.org/wiki/Great_Hypostyle_Hall_of_Karnak)
+**Photos:** [Karnak Temple Complex](https://en.wikipedia.org/wiki/Karnak) · [Great Hypostyle Hall](https://en.wikipedia.org/wiki/Great_Hypostyle_Hall)
 
 **Plan.** Disembark after breakfast and tour Karnak, followed by a papyrus-making demonstration. Afternoon flight to Cairo and check-in at the JW Marriott.
 
@@ -637,7 +637,7 @@ A ship has no street address, so enter the ship's name with the operator's Cairo
 | Country | Egypt |
 | Phone | +20 2 2418 0021 |
 
-Sources: [CruiseMapper](https://cruisemapper.com/ships/MS-Esplanade-1665) (owner and operator), [Mayfair fact sheet](https://www.luxorandaswan.com/fact-sheet/LQ-Esplanade.pdf) (office phone). The ship's own onboard number, if Gate 1 gives one, is better for emergencies.
+Sources: [Pure Nile Tours, MS Esplanade review](https://pureniletours.com/ms-esplanade-nile-cruise-review-2026-2027/) (operator), [Mayfair fact sheet](https://www.luxorandaswan.com/fact-sheet/LQ-Esplanade.pdf) (office phone). The ship's own onboard number, if Gate 1 gives one, is better for emergencies.
 
 ### Stay 4: JW Marriott Hotel Cairo, 21–23 Sep
 
