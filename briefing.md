@@ -152,7 +152,7 @@ Bring about **$600–800 per person in cash**, mostly crisp U.S. dollars in smal
 
 | Item | Estimate | Notes |
 | --- | --- | --- |
-| Tips (see next section) | $130–170 | Tour manager, driver, ship crew, small baksheesh |
+| Tips (see next section) | $150–170 | Tour manager, driver, ship crew, small baksheesh |
 | Meals not included (about 5 lunches, 4 dinners) | $150–250 | Hotel restaurants cost more than local ones |
 | Drinks | $50–100 | Beer $4–8, wine by the glass $8–15 at hotels and on board |
 | Visa | ~$30–35 | Price rising; check the official portal |
@@ -169,27 +169,41 @@ Optional tours booked before travel cost less than buying them on the spot, wher
 
 ## Tips and gratuities
 
-Budget roughly **$140–170 per person** for tips across the trip. Gate 1 already covers tips for porters, restaurant wait staff and local guides on *included* sightseeing; you tip the Tour Manager, the coach driver, guides on *optional* tours, the ship crew pool and the many small services along the way ([Gate 1](https://www.gate1travel.com/tour/egypt-tours-10deg3dcesp27.aspx)). Gate 1's own suggested amounts arrive with your final documents — use those if they differ from the guide below.
+Plan on about **$125–130 per person** for Gate 1's suggested tips to the Tour Manager, coach drivers and Nile cruise crew, plus a little local cash for tips on your own — about **$150–170 per person** in all. The amounts below are Gate 1's own suggestions for Egypt, per passenger regardless of age.
 
-Tipping (*baksheesh*) is part of how tourism workers earn a living in Egypt, not an optional extra ([Pure Nile Tours](https://pureniletours.com/tipping-in-egypt/)).
+### Gate 1's suggested tips
 
-| Who | Suggested, per person | When | Pay in |
+| Who | Gate 1 suggests (per person) | Your trip, per person | Your trip, for two |
 | --- | --- | --- | --- |
-| Gate 1 Tour Manager (with you throughout) | $5–7 per day (~$50–60 total) | Last evening, in an envelope | USD |
-| Coach driver | $2–3 per day (~$20–25 total) | End of tour, or when the driver changes | USD or EGP |
-| Nile cruise crew pool | $5–10 per night (~$15–30) | Envelope at reception, last night | USD or EGP |
-| Local guides on optional tours (Citadel, West Bank) | $3–5 per tour | End of each tour | EGP |
-| Hotel housekeeping | 20–50 LE per night | On the pillow, daily | EGP |
-| Restroom attendants | 5–10 LE | Each visit | EGP |
-| Site guards who unlock a view or pose for a photo | 20–50 LE, only if you accepted | On the spot | EGP |
-| Bar and restaurant meals you pay for | 10% if no service charge is shown | With the bill | EGP |
+| Tour Manager | $10 per day | ~$90 (9 days, 15–23 Sep) | ~$180 |
+| Coach driver | $2 per day, $1 per half day | ~$12–18 | ~$24–36 |
+| Nile cruise crew | $7 per day | ~$21 (3 days, 18–21 Sep) | ~$42 |
+| **Total** |  | **~$125–130** | **~$250–260** |
 
-How to make it painless:
+The day counts are estimates from your itinerary; the Tour Manager usually explains how and when to tip near the end of the tour. You may have several drivers in different cities, so tip each for the days they drove.
 
-- Prepare labeled envelopes before the trip with the Tour Manager, driver and crew amounts.
-- Keep a "tip pocket" of 10s and 20s separate from your wallet so you never flash a wad of cash.
-- Never tip in coins, and never tip in foreign coins at all.
-- A tip for a service you did not ask for is not owed; a polite "la, shukran" before it starts is the way to avoid the awkward moment.
+**Already included — no tip needed:** local guides, hotel porters, restaurant wait staff on included meals, and any other service listed in your itinerary, unless Gate 1 says otherwise. Ask the Tour Manager whether that covers the local guides on your optional Citadel and West Bank tours. Drivers give only limited help with luggage.
+
+### Tips on your own
+
+Tipping (*baksheesh*) is customary at restaurants and other places that cater to tourists, and most public restrooms are staffed.
+
+| Situation | Customary tip | Pay in |
+| --- | --- | --- |
+| Restaurant or bar meal you pay for | 10% for good service, unless a service charge is on the bill | EGP |
+| Staffed public restrooms | 5–10 LE | EGP |
+| Hotel housekeeping (optional; not on Gate 1's list) | 20–50 LE per night | EGP |
+| Felucca crews, carriage drivers and other services you hire yourself | 20–50 LE | EGP |
+| Site guards who unlock a view or pose for a photo | 20–50 LE, only if you accepted | EGP |
+
+Source: Gate 1 Travel, "Suggested Tipping: Egypt".
+
+### How to make it painless
+
+- Before you leave, prepare labeled envelopes in crisp U.S. dollars for the Tour Manager, the drivers and the ship's crew.
+- Keep a "tip pocket" of 10s and 20s in Egyptian pounds separate from your wallet so you never flash a wad of cash.
+- Never tip in coins, and never in foreign coins at all.
+- A tip for a service you did not ask for is not owed; a polite "la, shukran" (no, thank you) before it starts avoids the awkward moment.
 
 ## Packing list
 
