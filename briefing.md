@@ -265,6 +265,7 @@ The real risks on this trip are heat, stomach trouble and being hustled for mone
 ### Before you go
 
 - **Open items on the booking.** The 14 Sep Cairo pre-night was "on request" at booking; confirm it. Ask Gate 1 whether Abu Simbel is included on 18 Sep or optional.
+- **Flight details for Gate 1.** Add your own international flights to the Gate 1 reservation (My Account, or call Gate 1): AA 7024 arriving Cairo 5:20 PM on 14 Sep, and AA 6609 leaving Cairo 7:40 AM on 23 Sep. Gate 1 uses them to time your airport transfers in both directions. Update the reservation whenever the airline changes a flight or time.
 - **Final payment.** Due 16 June 2027.
 - **Visa.** Use only the official portal [visa2egypt.gov.eg](https://visa2egypt.gov.eg). Look-alike sites charge $50–100 more for the same visa.
 - **London connections.** Both Heathrow connections are on one ticket and stay airside, so a UK ETA is not currently required ([VisaVerge](https://www.visaverge.com/travel/us-citizens-transiting-heathrow-wont-need-eta-for-connecting-flights/)). A UK ETA (about £16, valid two years) is cheap insurance if a missed connection forces an overnight in London.
