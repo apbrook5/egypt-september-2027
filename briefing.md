@@ -296,7 +296,7 @@ The real risks on this trip are heat, stomach trouble and being hustled for mone
 
 ## Daily briefings
 
-One entry per day: what you see, why it matters, when it is crowded, what to look for, and what to watch out for. Each entry links to photo galleries of the sites.
+One entry per day: what you see, why it matters, when it is crowded, what to look for, and what to watch out for. Each entry links to Wikipedia articles on the sites.
 
 ![Route map: flights, Nile cruise and the coach to Abu Simbel](images/map-01.png)
 
@@ -306,7 +306,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Cairo airport to the hotel in Zamalek](images/map-02.png)
 
-**Photos:** [Cairo and Zamalek](https://en.wikipedia.org/wiki/Zamalek) · [Gezira Palace](https://en.wikipedia.org/wiki/Gezirah_Palace)
+**Wikipedia Links:** [Cairo and Zamalek](https://en.wikipedia.org/wiki/Zamalek) · [Gezira Palace](https://en.wikipedia.org/wiki/Gezirah_Palace)
 
 **Plan.** Land at Cairo International at 5:20 PM after an overnight flight and a morning in London. Buy the visa at the bank counters before immigration if you did not get an e-visa, change some money, then meet the Gate 1 transfer for the 45–75 minute drive to the Cairo Marriott in Zamalek. Eat light and sleep.
 
@@ -339,7 +339,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Giza Plateau and the Citadel](images/map-04.png)
 
-**Photos:** [Giza pyramid complex](https://en.wikipedia.org/wiki/Giza_pyramid_complex) · [Great Sphinx](https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza) · [Cairo Citadel](https://en.wikipedia.org/wiki/Cairo_Citadel) · [Mosque of Muhammad Ali](https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali)
+**Wikipedia Links:** [Giza pyramid complex](https://en.wikipedia.org/wiki/Giza_pyramid_complex) · [Great Sphinx](https://en.wikipedia.org/wiki/Great_Sphinx_of_Giza) · [Cairo Citadel](https://en.wikipedia.org/wiki/Cairo_Citadel) · [Mosque of Muhammad Ali](https://en.wikipedia.org/wiki/Mosque_of_Muhammad_Ali)
 
 **Plan.** Early coach to the Giza Plateau: the three great pyramids, the panoramic viewpoint and the Sphinx with Khafre's Valley Temple. Then a carpet-school stop. In the afternoon, your booked optional: Saladin's Citadel and the Mosque of Muhammad Ali, with lunch.
 
@@ -372,7 +372,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Aswan, Philae and the High Dam](images/map-05.png)
 
-**Photos:** [Philae](https://en.wikipedia.org/wiki/Philae) · [Aswan High Dam](https://en.wikipedia.org/wiki/Aswan_Dam) · [Aswan](https://en.wikipedia.org/wiki/Aswan)
+**Wikipedia Links:** [Philae](https://en.wikipedia.org/wiki/Philae) · [Aswan High Dam](https://en.wikipedia.org/wiki/Aswan_Dam) · [Aswan](https://en.wikipedia.org/wiki/Aswan)
 
 **Plan.** A pre-dawn start for the roughly 75-minute flight south. In Aswan, a stop at the High Dam (on most Gate 1 versions), then a motorboat to Philae Temple, lunch at a local restaurant and a perfume-shop visit. Free afternoon; overnight at the Tolip Aswan.
 
@@ -404,7 +404,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: the desert road from Aswan to Abu Simbel](images/map-06.png)
 
-**Photos:** [Abu Simbel temples](https://en.wikipedia.org/wiki/Abu_Simbel) · [Nefertari](https://en.wikipedia.org/wiki/Nefertari)
+**Wikipedia Links:** [Abu Simbel temples](https://en.wikipedia.org/wiki/Abu_Simbel) · [Nefertari](https://en.wikipedia.org/wiki/Nefertari)
 
 **Plan.** Confirm with Gate 1 whether Abu Simbel is included on your departure; on Gate 1's Esplanade program it is a day trip by early-morning coach, about 3.5 hours each way across the desert, returning to board the ship in the late afternoon. The ship stays docked in Aswan overnight.
 
@@ -433,7 +433,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: sailing past Kom Ombo, Edfu and the Esna lock](images/map-07.png)
 
-**Photos:** [Temple of Kom Ombo](https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo) · [Temple of Edfu](https://en.wikipedia.org/wiki/Temple_of_Edfu)
+**Wikipedia Links:** [Temple of Kom Ombo](https://en.wikipedia.org/wiki/Temple_of_Kom_Ombo) · [Temple of Edfu](https://en.wikipedia.org/wiki/Temple_of_Edfu)
 
 **Plan.** The ship sails at dawn to Kom Ombo for a morning visit, then on to Edfu for the Temple of Horus in the early afternoon. Dinner on board as the ship continues toward Luxor, passing through the Esna lock.
 
@@ -467,7 +467,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Luxor West Bank and Luxor Temple](images/map-08.png)
 
-**Photos:** [Valley of the Kings](https://en.wikipedia.org/wiki/Valley_of_the_Kings) · [Temple of Hatshepsut](https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut) · [Colossi of Memnon](https://en.wikipedia.org/wiki/Colossi_of_Memnon) · [Luxor Temple](https://en.wikipedia.org/wiki/Luxor_Temple)
+**Wikipedia Links:** [Valley of the Kings](https://en.wikipedia.org/wiki/Valley_of_the_Kings) · [Temple of Hatshepsut](https://en.wikipedia.org/wiki/Mortuary_Temple_of_Hatshepsut) · [Colossi of Memnon](https://en.wikipedia.org/wiki/Colossi_of_Memnon) · [Luxor Temple](https://en.wikipedia.org/wiki/Luxor_Temple)
 
 **Plan.** Your booked optional, an early-morning West Bank excursion of about 6 hours: the Valley of the Kings, Queen Hatshepsut's temple and the Colossi of Memnon. Lunch on board, a rest, then Luxor Temple in the late afternoon. The ship stays docked in Luxor overnight.
 
@@ -506,7 +506,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: Karnak Temple, Luxor](images/map-09.png)
 
-**Photos:** [Karnak Temple Complex](https://en.wikipedia.org/wiki/Karnak) · [Great Hypostyle Hall](https://en.wikipedia.org/wiki/Great_Hypostyle_Hall)
+**Wikipedia Links:** [Karnak Temple Complex](https://en.wikipedia.org/wiki/Karnak) · [Great Hypostyle Hall](https://en.wikipedia.org/wiki/Great_Hypostyle_Hall)
 
 **Plan.** Disembark after breakfast and tour Karnak, followed by a papyrus-making demonstration. Afternoon flight to Cairo and check-in at the JW Marriott.
 
@@ -532,7 +532,7 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 ![Map: the Grand Egyptian Museum, Khan el-Khalili and the JW Marriott](images/map-10.png)
 
-**Photos:** [Grand Egyptian Museum](https://en.wikipedia.org/wiki/Grand_Egyptian_Museum) · [Khufu ship](https://en.wikipedia.org/wiki/Khufu_ship) · [Khan el-Khalili](https://en.wikipedia.org/wiki/Khan_el-Khalili)
+**Wikipedia Links:** [Grand Egyptian Museum](https://en.wikipedia.org/wiki/Grand_Egyptian_Museum) · [Khufu ship](https://en.wikipedia.org/wiki/Khufu_ship) · [Khan el-Khalili](https://en.wikipedia.org/wiki/Khan_el-Khalili)
 
 **Plan.** Day 9 of the tour: a guided visit to the Grand Egyptian Museum, included in your Gate 1 package. Whether Khan el-Khalili is part of the day or free time on your own is set by your final Gate 1 documents. Farewell dinner with the Tour Manager in the evening.
 
