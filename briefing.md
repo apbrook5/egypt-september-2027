@@ -205,6 +205,21 @@ Source: Gate 1 Travel, "Suggested Tipping: Egypt".
 - Never tip in coins, and never in foreign coins at all.
 - A tip for a service you did not ask for is not owed; a polite "la, shukran" (no, thank you) before it starts avoids the awkward moment.
 
+### U.S. bills to bring for Gate 1 tips
+
+For two travelers, the Gate 1 tips above take **12 bills, $262 in all**, with one envelope per recipient covering you both.
+
+| Envelope | For two | Bills |
+| --- | --- | --- |
+| Tour Manager (9 days) | $180 | 1 × $100, 1 × $50, 1 × $20, 1 × $10 |
+| Nile cruise crew (3 days) | $42 | 2 × $20, 2 × $1 |
+| Drivers (about 4: Cairo, Aswan, the cruise excursions, Cairo again) | $40 | 1 × $10 each |
+| **Total** | **$262** | **1 × $100, 1 × $50, 3 × $20, 5 × $10, 2 × $1** |
+
+The driver line rounds Gate 1’s suggestion up so each driver gets one $10 bill. If the Tour Manager is with you a day more or less, add or take out one $20.
+
+**Visa, only if you buy it on arrival.** The e-visa is paid by card online and needs no cash. At Cairo airport the visa is U.S. cash in exact change: $30 in 2026, possibly $33 from January 2027 ([VisaVerge](https://www.visaverge.com/news/visa-on-arrival-fee-in-egypt-rises-to-30-in-cash-on-march-1-2026/), [eTravelSim](https://etravelsim.com/en-ae/blogs/updates/egypt-visa-e-visa-visa-on-arrival-fees)). To cover either price, bring each of you one $20, one $10 and three $1 bills: 10 more bills, $66 for two.
+
 ## Packing list
 
 Pack light, breathable and modest, in one checked bag each plus a daypack: you move hotels four times and the domestic flights may enforce tighter limits than your international tickets (confirm Gate 1's domestic allowance — often about 44 lb / 20 kg). Laundry is available on the ship and at the hotels.
