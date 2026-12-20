@@ -331,6 +331,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Watch out for.** Airport touts offering "help" with visas or bags — use only the bank counters and your Gate 1 representative.
 
+**Photography.** Keep your phone away at the visa counters, passport control and the security checks; airports count as sensitive sites. On the drive in, don’t photograph police, soldiers, checkpoints or the Nile bridges ([U.S. Commerce Department](https://trade.gov/country-commercial-guides/egypt-business-travel)).
+
 **Restrooms.** The airport restrooms past immigration and near baggage claim are clean and free; use them before the 45–75 minute drive into the city. The hotel lobby restrooms are excellent.
 
 ### Wed 15 Sep — Free day in Cairo
@@ -347,6 +349,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 - **A sunset felucca** from the Corniche: one hour on a traditional sailboat, price agreed up front.
 
 **Watch out for.** Doing too much on day one. Your body clock is 8 hours behind; the 6 PM meeting matters most.
+
+**Photography.** The views from Cairo Tower are fine to photograph; just don’t zoom in on government buildings or bridges below. The Egyptian Museum allows phone and camera photos without flash; a tripod needs its own ticket ([Egyptian Museum](https://egymonuments.gov.eg/museums/egyptian-museum)). In Coptic Cairo’s churches and the synagogue, photos without flash are usually fine; put the camera away during services and obey any “no photos” sign. Ask before photographing people, and don’t photograph children.
 
 **Restrooms.** Use the hotel before you head out. The Egyptian Museum has restrooms near the entrance and gift shop; Cairo Tower has small ones at the base. In Coptic Cairo, facilities are few and basic, so plan around the hotel or a café where you buy a drink.
 
@@ -381,6 +385,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Dangers and annoyances.** This is the most intense hustle zone in Egypt: camel and horse handlers, "free" photos, fake ticket checkers and souvenir sellers. Stay near your guide, agree any price before touching an animal, and keep moving. There is almost no shade on the plateau. At the mosque, remove shoes and cover shoulders and knees.
 
+**Photography.** Phones and cameras are free to use across the Giza Plateau, at the Sphinx and in the Valley Temple. Inside the Great Pyramid, keep a camera in your bag; a quick phone photo is usually tolerated ([Earth Trekkers](https://www.earthtrekkers.com/?p=39215)). Camel and horse handlers who pose for a picture expect money, so agree a price first or don’t take it. The Citadel and the Mosque of Muhammad Ali allow photos; inside the mosque, don’t photograph people at prayer.
+
 **Restrooms.** The best on the Giza Plateau are in the new visitor center at the entrance; use them before you start, since the plateau itself has only a few basic blocks and long walks between them. There are also facilities near the Sphinx and Valley Temple exit. The carpet school and the lunch restaurant are good, clean stops. At the Citadel, restrooms are near the Mosque of Muhammad Ali courtyard, with attendants.
 
 ### Fri 17 Sep — Fly to Aswan: Philae Temple and the High Dam
@@ -413,6 +419,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **If you have energy.** Tea on the terrace of the Old Cataract Hotel at sunset, where Agatha Christie stayed and set part of *Death on the Nile* (minimum spend applies; smart-casual dress).
 
+**Photography.** Philae has no restrictions for phones or handheld cameras; no flash inside the temple rooms. The High Dam is still a security site: views are fine, but telephoto lenses and video are not allowed, and don’t photograph the soldiers or guard posts ([AAA](https://aaa.com/tripcanvas/attraction/aswan-high-dam-VA1569), [Lonely Planet](https://www.lonelyplanet.com/pois/1027475)). No photos at Cairo or Aswan airport security.
+
 **Restrooms.** Use the hotel or Cairo airport before the flight; the flight is short with no service worth waiting for. At Philae, the boat landing on the mainland has restrooms; use them before you board, because the island's facilities near the café are small and busy. The High Dam stop has only basic toilets. Lunch is the best stop of the day.
 
 ### Sat 18 Sep — Abu Simbel and boarding the MS Esplanade
@@ -441,6 +449,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 **Back on the ship.** Settle in, find the sundeck, and consider the optional felucca ride at sunset around Elephantine Island and Kitchener's Island. It is the quietest, most beautiful hour of the trip.
 
 **If Abu Simbel is optional and you skip it.** Spend the morning on a felucca, visit the Nubian Museum (excellent and uncrowded) or the Unfinished Obelisk, which would have been the largest ever raised — about 42 m — had it not cracked in the quarry.
+
+**Photography.** Phone and handheld camera photos are allowed outside and inside both temples, without flash; tripods and professional gear may need an extra ticket ([The Travel Tinker](https://thetraveltinker.com/egypt/abu-simbel-a-visitors-guide/)). Guards inside may offer a “special” angle for a tip; you don’t need it. On the desert road, don’t photograph the police checkpoints or escort vehicles.
 
 **Restrooms.** This is the hardest day: about 3.5 hours each way across the desert, usually with one rest stop at a roadside café. Use the hotel restroom before the 4 AM departure even if you don't feel the need, and drink steadily rather than all at once. Abu Simbel has restrooms at the visitor center by the entrance, but none near the temples; go on the way in, not on the way out when everyone else does. Back on the ship, your cabin is a short walk away.
 
@@ -475,6 +485,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 **Crowds.** Heavy. Most Aswan–Luxor ships keep the same schedule, so every boat arrives at Kom Ombo and Edfu within the same hour. Let the first rush pass the gateway and work against the flow.
 
 **Watch out for.** At Edfu you usually reach the temple by horse-drawn carriage (caleche). Gate 1 arranges it, but drivers ask for tips and may suggest "extra" stops; a 20–50 LE tip is enough. If a horse looks lame or abused, say so to the Tour Manager. Midday heat at Edfu is serious — drink before you leave the ship.
+
+**Photography.** Kom Ombo and Edfu are open-air temples, and phone and camera photos are covered by the entry ticket. Turn the flash off in the dark inner sanctuaries and in the Crocodile Museum. Vendors on the boats at the Esna lock are happy to be photographed, but may expect you to buy something.
 
 **Restrooms.** The easiest day: the ship docks close to both temples, so use your cabin right before going ashore. Kom Ombo has restrooms near the entrance and Crocodile Museum. At Edfu, facilities are at the visitor center by the entrance; the caleche ride makes a return trip to the ship impractical, so go before you leave.
 
@@ -515,6 +527,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Watch out for.** Steep ramps and stairs in the tombs. No flash photography, and guards inside tombs who offer to let you photograph a closed area or touch something for a tip — decline. Hawkers at the Valley exit and the Colossi are persistent. Small electric trams link the Valley's visitor center and the tombs for a small fee; take them.
 
+**Photography.** The Valley of the Kings is the strictest site of the trip, and its rules change often. Recent visitors report that phone and camera photos without flash are allowed in the standard tombs with no extra pass ([We Seek Travel](https://www.weseektravel.com/best-tombs-in-valley-of-the-kings/)), while other guides still describe a paid photo ticket and limits in the premium tombs such as Tutankhamun’s. Ask at the visitor center when you buy tickets, never use flash, and don’t film video close to the walls. Hatshepsut’s temple, the Colossi of Memnon and Luxor Temple allow photos freely; no flash in the painted chapels.
+
 **Restrooms.** At the Valley of the Kings, the reliable restrooms are at the visitor center where you buy extra tickets and board the tram; there are none inside the tombs and few in the valley itself. Hatshepsut's temple has facilities near the parking area and entrance, a long, shadeless walk from the temple. The Colossi of Memnon have little or nothing. Back at the ship for lunch is your reset. Luxor Temple has restrooms near the entrance.
 
 ### Tue 21 Sep — Karnak Temple, then fly to Cairo
@@ -540,6 +554,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 **Crowds.** Busy from 9 to 11 AM as ships disembark; the hypostyle hall is the bottleneck. Side courts and the open-air museum are usually quiet.
 
 **Watch out for.** Very uneven ground and fallen blocks. The papyrus shop has fixed but high prices; genuine papyrus is fibrous and doesn't crack when gently rolled. Domestic flights can be rescheduled at short notice; keep valuables and medicines in your carry-on.
+
+**Photography.** Karnak allows phones and cameras throughout, with no flash near painted surfaces. Photographing the papyrus demonstration is welcome. No photos at Luxor airport security.
 
 **Restrooms.** Use your cabin one last time before disembarking. Karnak's restrooms are at the visitor center by the main entrance; the complex is huge, so don't wait until you are deep inside. The papyrus shop and Luxor airport both have decent facilities.
 
@@ -568,6 +584,8 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Watch out for.** Pickpockets and "guides" in the bazaar who steer you to a cousin's shop. Bargain hard and enjoy it. Pack tonight: tomorrow's pickup is before dawn.
 
+**Photography.** The Grand Egyptian Museum allows personal photos and video on phones and cameras, but no flash, tripods, selfie sticks, drones or live streaming ([Khaleej Times](https://www.khaleejtimes.com/world/mena/egypt-grand-egyptian-museum-visitors-guide)). Professional equipment is barred, and one guide reports that cameras with detachable lenses are turned away, so a phone is the safe choice ([Enterprise](https://enterpriseam.com/egypt/2025/11/05/your-step-by-step-guide-to-planning-your-gem-visit/)). Some galleries, including Tutankhamun’s, may limit photos; follow the signs. In Khan el-Khalili, ask before photographing shopkeepers or people in cafés, and don’t photograph children or police.
+
 **Restrooms.** The Grand Egyptian Museum has the best public restrooms of the trip: modern, plentiful and free, on several levels. Khan el-Khalili is the opposite; restrooms are scarce and basic. Use the lunch restaurant before you go in, or buy a drink at one of the larger cafés on the square and use theirs.
 
 ### Thu 23 Sep — Home
@@ -578,9 +596,13 @@ One entry per day: what you see, why it matters, when it is crowded, what to loo
 
 **Watch out for.** Cairo airport has a security screening at the terminal door as well as at the gate; allow three hours. Spend or change leftover pounds before security. Antiquities, even small fragments, cannot leave Egypt; keep receipts for any souvenir that looks old.
 
+**Photography.** Pack the camera before the screening at the terminal door, and take no photos at security, passport control or of police and soldiers.
+
 **Restrooms.** Cairo airport's departure area and Heathrow's terminals are clean. On the long flight home, you're back to familiar ground.
 
 ## Sources
+
+Photography rules: [Ahram Online, August 2026](https://english.ahram.org.eg/News/574879.aspx) and the sources linked in each day’s note.
 
 Bookings: Gate 1 and American Airlines booking details, 2 December 2026. Tour structure and inclusions: [Gate 1, 10-day Esplanade program](https://www.gate1travel.com/tour/egypt-tours-10deg3dcesp27.aspx) and [Gate 1, Classic program details](https://www.gate1travel.com/tour/egypt-tours-12deg6dc26.aspx). Security: [OSAC Egypt report, May 2026](https://osac.gov/Content/Report/f9535564-b44b-40f6-971b-1c31033d9a55). Visa: [Wego](https://blog.wego.com/egypt-evisa/). UK transit: [VisaVerge](https://www.visaverge.com/travel/us-citizens-transiting-heathrow-wont-need-eta-for-connecting-flights/). Exchange rate: [Wise](https://wise.com/au/currency-converter/usd-to-egp-rate). Tipping: [Pure Nile Tours](https://pureniletours.com/tipping-in-egypt/). Scams: [In Your Pocket](https://www.inyourpocket.com/egypt/articles/common-egypt-travel-scams-and-how-to-avoid-them). Valley of the Kings tickets: [Earth Trekkers](https://www.earthtrekkers.com/how-to-visit-valley-of-the-kings-luxor-egypt). Grand Egyptian Museum: [Lonely Planet](https://www.lonelyplanet.com/points-of-interest/grand-egyptian-museum/1664029), [Egypt Today](https://www.egypttoday.com/Article/4/150275/Grand-Egyptian-Museum-Announces-New-Ticket-Prices-Starting-November-1). Site history is general reference knowledge; check prices and opening details again shortly before travel.
 
